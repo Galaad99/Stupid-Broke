@@ -1,0 +1,9 @@
+pymupdf
+openai
+python-dotenv
+rich
+tiktoken
+pytesseract
+Pillow
+streamlit
+plotly

@@ -1,0 +1,11 @@
+.env
+data/pdfs/**/*.pdf
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.pytest_cache/
+.coverage
+htmlcov/
+.DS_Store
