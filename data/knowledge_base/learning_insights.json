@@ -1,0 +1,11 @@
+{
+  "generated_at": "2026-03-12T11:54:44Z",
+  "insights": {
+    "reliable_signal_types": [],
+    "unreliable_signal_types": [],
+    "theme_reliability_ranking": [],
+    "systematic_biases": [],
+    "recommended_caution_areas": [],
+    "meta_reasoning": "All hypotheses are pending, and no calibration statistics are available. This indicates a lack of data for drawing conclusions about signal reliability or theme performance. Future hypothesis generation should prioritize obtaining more complete datasets and ensuring timely evaluations to enable effective backtesting and calibration."
+  }
+}

@@ -17,8 +17,9 @@ class InvestmentHypothesis:
     theme: str
     hypothesis: str
     confidence_score: float
-    supporting_signals: List[str]
-    counter_signals: List[str]
+    confidence_label: str
+    supporting_signals: List[Any]
+    counter_signals: List[Any]
     status: str  # "active" | "weakened" | "confirmed"
 
 
@@ -93,19 +94,40 @@ class KnowledgeStore:
         reviews = self._read_json_list(self.reviews_path)
         filename = str(analysis.get("filename", "") or "")
 
-        if any(
-            isinstance(r, dict) and (r.get("filename") or "") == filename
-            for r in reviews
-        ):
-            return False
+        # Chercher si une review avec ce filename existe déjà
+        existing_index: int | None = None
+        existing_review_number: int | None = None
+        for idx, r in enumerate(reviews):
+            if not isinstance(r, dict):
+                continue
+            if (r.get("filename") or "") == filename:
+                existing_index = idx
+                try:
+                    existing_review_number = int(
+                        (r.get("review_number") or 0)  # type: ignore[arg-type]
+                    )
+                except Exception:
+                    existing_review_number = None
+                break
 
-        review_number = self._extract_review_number(filename)
+        # (Ré)attribuer le review_number : on conserve celui déjà présent
+        # s'il existe, sinon on le déduit du nom de fichier.
+        review_number = (
+            existing_review_number
+            if existing_review_number is not None
+            else self._extract_review_number(filename)
+        )
         analysis = {
             **analysis,
             "review_number": review_number,
         }
 
-        reviews.append(analysis)
+        if existing_index is not None:
+            # Mise à jour en place de l'entrée existante (upsert)
+            reviews[existing_index] = analysis
+        else:
+            # Nouvelle entrée
+            reviews.append(analysis)
         reviews_sorted = sorted(
             reviews,
             key=lambda r: int(
@@ -113,7 +135,9 @@ class KnowledgeStore:
             ),
         )
         self._write_json_list(self.reviews_path, reviews_sorted)
-        return True
+
+        # True si nouvelle entrée, False si mise à jour d'une entrée existante
+        return existing_index is None
 
     def get_all_reviews(self) -> List[Dict[str, Any]]:
         """
@@ -189,6 +213,22 @@ class KnowledgeStore:
         theme = str(hypothesis.get("theme", "") or "").strip()
         hyp_text = str(hypothesis.get("hypothesis", "") or "").strip()
         confidence = float(hypothesis.get("confidence_score", 0.0) or 0.0)
+        # Calcul simple au cas où le label n'a pas déjà été fourni
+        if "confidence_label" in hypothesis:
+            confidence_label = str(hypothesis.get("confidence_label") or "")
+        else:
+            if confidence < 0.25:
+                confidence_label = "Faible"
+            elif confidence < 0.40:
+                confidence_label = "Spéculatif"
+            elif confidence < 0.55:
+                confidence_label = "Modéré"
+            elif confidence < 0.70:
+                confidence_label = "Solide"
+            elif confidence < 0.85:
+                confidence_label = "Fort"
+            else:
+                confidence_label = "Très fort"
         supporting = hypothesis.get("supporting_signals") or []
         counter = hypothesis.get("counter_signals") or []
         status = str(hypothesis.get("status") or "active")
@@ -203,8 +243,11 @@ class KnowledgeStore:
             theme=theme,
             hypothesis=hyp_text,
             confidence_score=confidence,
-            supporting_signals=list(map(str, supporting)),
-            counter_signals=list(map(str, counter)),
+            confidence_label=confidence_label,
+            # On conserve la structure telle quelle (dicts avec signal/source),
+            # sans les convertir en chaînes, pour un rendu propre dans le dashboard.
+            supporting_signals=supporting,
+            counter_signals=counter,
             status=status,
         )
 
@@ -217,7 +260,39 @@ class KnowledgeStore:
         """
         Retourne la liste de toutes les hypothèses.
         """
-        return self._read_json_list(self.hypotheses_path)
+        raw_list = self._read_json_list(self.hypotheses_path)
+
+        # Migration douce : si certains signaux ont été sauvegardés comme
+        # chaînes "{'signal': ..., 'source': ...}", on les reconvertit en dict.
+        import ast
+
+        for hyp in raw_list:
+            if not isinstance(hyp, dict):
+                continue
+            for field in ("supporting_signals", "counter_signals"):
+                items = hyp.get(field) or []
+                if not isinstance(items, list):
+                    continue
+                cleaned: List[Any] = []
+                for it in items:
+                    if isinstance(it, dict):
+                        cleaned.append(it)
+                    elif isinstance(it, str):
+                        txt = it.strip()
+                        if txt.startswith("{") and txt.endswith("}"):
+                            try:
+                                parsed = ast.literal_eval(txt)
+                                if isinstance(parsed, dict):
+                                    cleaned.append(parsed)
+                                    continue
+                            except Exception:
+                                pass
+                        cleaned.append(txt)
+                    else:
+                        cleaned.append(it)
+                hyp[field] = cleaned
+
+        return raw_list
 
     def update_hypothesis_status(
         self,

@@ -7,3 +7,9 @@ pytesseract
 Pillow
 streamlit
 plotly
+requests
+jinja2
+feedparser
+newspaper3k
+schedule
+lxml[html_clean]

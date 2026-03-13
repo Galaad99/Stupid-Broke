@@ -1,0 +1,26 @@
+{
+  "last_run": "2026-03-13T04:18:50",
+  "articles_fetched": 126,
+  "articles_kept": 56,
+  "articles_analyzed": 25,
+  "facts_added": 0,
+  "subjects_enriched": [],
+  "new_subjects_created": [],
+  "sources": {
+    "reuters": {
+      "fetched": 0,
+      "kept": 0,
+      "analyzed": 0
+    },
+    "bloomberg": {
+      "fetched": 86,
+      "kept": 30,
+      "analyzed": 12
+    },
+    "ft": {
+      "fetched": 40,
+      "kept": 26,
+      "analyzed": 13
+    }
+  }
+}

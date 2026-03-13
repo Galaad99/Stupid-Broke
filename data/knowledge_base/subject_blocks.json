@@ -1,0 +1,62 @@
+[
+  {
+    "id": "subj_1",
+    "subject_name": "Baisse des taux directeurs de la Fed d'ici fin 2026",
+    "theme": "Economics",
+    "trend": "growing"
+  },
+  {
+    "id": "subj_2",
+    "subject_name": "Réarmement européen et hausse durable des budgets de défense",
+    "theme": "Military & Defense",
+    "trend": "growing"
+  },
+  {
+    "id": "subj_3",
+    "subject_name": "Prix du pétrole brut au-dessus de 100$ avec tensions au Moyen-Orient",
+    "theme": "Energy & Commodities",
+    "trend": "stable"
+  },
+  {
+    "id": "subj_4",
+    "subject_name": "Accélération de l'IA générative dans les big tech US",
+    "theme": "Technology",
+    "trend": "growing"
+  },
+  {
+    "id": "subj_5",
+    "subject_name": "Risque de fragmentation géopolitique entre blocs US-Chine-Russie",
+    "theme": "Geopolitics",
+    "trend": "growing"
+  },
+  {
+    "id": "subj_6",
+    "subject_name": "Rally durable des indices boursiers US et mondiaux",
+    "theme": "Financial Markets",
+    "trend": "stable"
+  },
+  {
+    "id": "subj_7",
+    "subject_name": "Victoire du candidat démocrate à l'élection présidentielle américaine 2028",
+    "theme": "Geopolitics",
+    "trend": "stable"
+  },
+  {
+    "id": "subj_8",
+    "subject_name": "Bitcoin au-dessus de 100 000$ avant fin 2027",
+    "theme": "Financial Markets",
+    "trend": "growing"
+  },
+  {
+    "id": "subj_9",
+    "subject_name": "Élargissement de l'OTAN et intégration de nouveaux pays d'Europe de l'Est",
+    "theme": "Military & Defense",
+    "trend": "growing"
+  },
+  {
+    "id": "subj_10",
+    "subject_name": "Boom des investissements dans les infrastructures de transition énergétique en Europe",
+    "theme": "Industrial Transformation",
+    "trend": "growing"
+  }
+]

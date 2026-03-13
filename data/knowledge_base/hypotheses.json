@@ -1,649 +1,2006 @@
 [
   {
-    "id": "Geopolitics_20260312033749",
-    "created_date": "2026-03-12T03:37:49Z",
-    "last_updated": "2026-03-12T03:37:49Z",
+    "id": "Geopolitics_20260312080529",
+    "created_date": "2026-03-12T08:05:29Z",
+    "last_updated": "2026-03-12T08:05:29Z",
     "theme": "Geopolitics",
-    "hypothesis": "Iran's strengthening alliances with Russia and China will lead to a shift in global energy markets, reducing Western influence.",
-    "confidence_score": 0.7,
-    "supporting_signals": [
-      "Iran's alliances with Russia and China indicate a shift away from Western influence.",
-      "Iran and Russia signed an agreement for nuclear energy cooperation."
-    ],
-    "counter_signals": [
-      "Western sanctions could still limit Iran's energy exports.",
-      "Global energy demand shifts could impact the effectiveness of these alliances."
-    ],
-    "status": "active"
-  },
-  {
-    "id": "Technology_20260312033749",
-    "created_date": "2026-03-12T03:37:49Z",
-    "last_updated": "2026-03-12T03:37:49Z",
-    "theme": "Technology",
-    "hypothesis": "The massive investments in AI infrastructure by OpenAI, Oracle, and NVIDIA will drive significant growth in cloud computing and semiconductor sectors.",
+    "hypothesis": "Investir dans l'ETF iShares MSCI China A (CNYA) pourrait être intéressant en raison de la stratégie de la Chine visant à réduire sa dépendance technologique et à renforcer son autonomie en semi-conducteurs.",
     "confidence_score": 0.8,
     "supporting_signals": [
-      "Massive AI investments suggest rapid technological advancements and industrial shifts.",
-      "Oracle's significant stock increase reflects market confidence in its strategic positioning."
+      {
+        "signal": "China is restricting access to foreign semiconductors to promote domestic solutions.",
+        "source": "Octogone 75.pdf"
+      },
+      {
+        "signal": "China's move towards chip autonomy indicates a shift towards technological self-reliance.",
+        "source": "Octogone 72.pdf"
+      }
     ],
     "counter_signals": [
-      "Potential regulatory challenges in AI and technology sectors.",
-      "Economic downturns could impact investment flows into technology."
+      {
+        "signal": "Potential geopolitical tensions could lead to sanctions affecting China's tech sector.",
+        "source": "general"
+      },
+      {
+        "signal": "This hypothesis should be abandoned if China fails to achieve significant technological milestones within the next two years.",
+        "source": "general"
+      }
     ],
     "status": "active"
   },
   {
-    "id": "EnergyCommodities_20260312033749",
-    "created_date": "2026-03-12T03:37:49Z",
-    "last_updated": "2026-03-12T03:37:49Z",
-    "theme": "Energy & Commodities",
-    "hypothesis": "Ethiopia's GERD project will enhance its energy capacity and position it as a regional energy exporter, impacting regional power dynamics.",
-    "confidence_score": 0.6,
-    "supporting_signals": [
-      "Ethiopia's energy ambitions could shift regional power dynamics.",
-      "The GERD project aims to enhance energy production and export capacity."
-    ],
-    "counter_signals": [
-      "Regional tensions with Egypt and Sudan over Nile water could impact the project's success.",
-      "Infrastructure challenges could delay the project's full operational capacity."
-    ],
-    "status": "active"
-  },
-  {
-    "id": "FinancialMarkets_20260312033749",
-    "created_date": "2026-03-12T03:37:49Z",
-    "last_updated": "2026-03-12T03:37:49Z",
-    "theme": "Financial Markets",
-    "hypothesis": "The integration of cryptocurrencies by PayPal and regulatory adjustments by the SEC will accelerate mainstream adoption of digital assets, boosting cryptocurrency markets.",
-    "confidence_score": 0.75,
-    "supporting_signals": [
-      "Cryptocurrency markets are becoming more mainstream with institutional support.",
-      "Regulatory changes could accelerate the growth of crypto markets."
-    ],
-    "counter_signals": [
-      "Volatility in cryptocurrency markets could deter some investors.",
-      "Potential regulatory crackdowns could impact market growth."
-    ],
-    "status": "active"
-  },
-  {
-    "id": "Geopolitics_20260312035805",
-    "created_date": "2026-03-12T03:58:05Z",
-    "last_updated": "2026-03-12T03:58:05Z",
-    "theme": "Geopolitics",
-    "hypothesis": "France's recognition of the State of Palestine could lead to increased diplomatic tensions in the Middle East, impacting regional stability and investment flows.",
-    "confidence_score": 0.6,
-    "supporting_signals": [
-      "France's recognition of Palestine may alter diplomatic relations in the Middle East.",
-      "Geopolitical tensions involving Iran and its alliances are already present."
-    ],
-    "counter_signals": [
-      "The international community may not follow France's lead, limiting the impact.",
-      "Israel and Palestine may not escalate tensions despite the recognition."
-    ],
-    "status": "active"
-  },
-  {
-    "id": "Technology_20260312035805",
-    "created_date": "2026-03-12T03:58:05Z",
-    "last_updated": "2026-03-12T03:58:05Z",
-    "theme": "Technology",
-    "hypothesis": "The strategic partnerships between OpenAI, Oracle, and NVIDIA will lead to a competitive advantage in AI infrastructure, influencing global technological leadership and market dynamics.",
-    "confidence_score": 0.8,
-    "supporting_signals": [
-      "The AI sector is undergoing rapid industrialization with significant investments.",
-      "Oracle's central role in AI infrastructure could shift industry dynamics."
-    ],
-    "counter_signals": [
-      "Other global tech giants may counteract by increasing their own investments.",
-      "Regulatory challenges and market saturation could limit growth."
-    ],
-    "status": "active"
-  },
-  {
-    "id": "EnergyCommodities_20260312035805",
-    "created_date": "2026-03-12T03:58:05Z",
-    "last_updated": "2026-03-12T03:58:05Z",
-    "theme": "Energy & Commodities",
-    "hypothesis": "Iran's nuclear energy agreements with Russia could lead to increased energy independence, mitigating the impact of Western sanctions and altering regional energy dynamics.",
-    "confidence_score": 0.7,
-    "supporting_signals": [
-      "Iran's energy partnerships may mitigate the impact of Western sanctions.",
-      "Russia's involvement in Iran's energy sector is a strategic move."
-    ],
-    "counter_signals": [
-      "Sanctions may still limit Iran's ability to fully benefit from these agreements.",
-      "Regional opposition to Iran's nuclear advancements could lead to geopolitical tensions."
-    ],
-    "status": "active"
-  },
-  {
-    "id": "Geopolitics_20260312040257",
-    "created_date": "2026-03-12T04:02:57Z",
-    "last_updated": "2026-03-12T04:02:57Z",
-    "theme": "Geopolitics",
-    "hypothesis": "The intensifying AI rivalry between the US and China will lead to increased government intervention and regulation in the tech sector, impacting global tech companies' operations and valuations.",
-    "confidence_score": 0.7,
-    "supporting_signals": [
-      "OpenAI's actions against Chinese entities highlight strategic importance of AI.",
-      "Intensifying AI competition between the US and China."
-    ],
-    "counter_signals": [
-      "Potential for international cooperation in AI standards and regulations.",
-      "Existing partnerships between US and Chinese tech firms could mitigate tensions."
-    ],
-    "status": "active"
-  },
-  {
-    "id": "Economics_20260312040257",
-    "created_date": "2026-03-12T04:02:57Z",
-    "last_updated": "2026-03-12T04:02:57Z",
+    "id": "Economics_20260312080529",
+    "created_date": "2026-03-12T08:05:29Z",
+    "last_updated": "2026-03-12T08:05:29Z",
     "theme": "Economics",
-    "hypothesis": "The economic instability in Niger and its request for IMF assistance will lead to increased foreign investment in West African infrastructure, potentially boosting regional economic growth.",
-    "confidence_score": 0.6,
-    "supporting_signals": [
-      "Niger requested IMF assistance amid economic sanctions.",
-      "IMF involvement often leads to increased foreign investment."
-    ],
-    "counter_signals": [
-      "Political instability in Niger could deter investors.",
-      "Sanctions and governance issues may slow investment flows."
-    ],
-    "status": "active"
-  },
-  {
-    "id": "IndustrialTransformation_20260312040257",
-    "created_date": "2026-03-12T04:02:57Z",
-    "last_updated": "2026-03-12T04:02:57Z",
-    "theme": "Industrial Transformation",
-    "hypothesis": "Innovations in lithium extraction will reduce production costs and environmental impact, accelerating the adoption of electric vehicles and impacting the automotive supply chain.",
-    "confidence_score": 0.8,
-    "supporting_signals": [
-      "Flash Joule Heating could revolutionize lithium extraction.",
-      "Potential for significant changes in the lithium extraction industry."
-    ],
-    "counter_signals": [
-      "Technological and economic challenges in scaling new extraction methods.",
-      "Potential regulatory hurdles in new extraction technologies."
-    ],
-    "status": "active"
-  },
-  {
-    "id": "Geopolitics_20260312040935",
-    "created_date": "2026-03-12T04:09:35Z",
-    "last_updated": "2026-03-12T04:09:35Z",
-    "theme": "Geopolitics",
-    "hypothesis": "US secret operations in Venezuela to secure oil resources will lead to increased geopolitical tensions and volatility in the global oil market.",
+    "hypothesis": "Investir dans l'ETF Global X Lithium & Battery Tech (LIT) pourrait être intéressant en raison de la montée en puissance des batteries sodium-ion comme alternative aux batteries lithium-ion.",
     "confidence_score": 0.7,
     "supporting_signals": [
-      "U.S. strategic interest in Venezuelan oil reserves.",
-      "Potential for increased U.S. involvement in Venezuelan affairs."
+      {
+        "signal": "Sodium-ion batteries could disrupt current battery markets.",
+        "source": "Octogone 77.pdf"
+      },
+      {
+        "signal": "Advanced battery technology is crucial for EVTOL success.",
+        "source": "Octogone 74.pdf"
+      }
     ],
     "counter_signals": [
-      "Potential diplomatic backlash against US actions.",
-      "Stabilization efforts by other global powers could mitigate volatility."
+      {
+        "signal": "If sodium-ion technology fails to achieve commercial viability, the investment thesis would be undermined.",
+        "source": "general"
+      },
+      {
+        "signal": "This hypothesis should be abandoned if major battery manufacturers do not adopt sodium-ion technology within the next three years.",
+        "source": "general"
+      }
     ],
     "status": "active"
   },
   {
-    "id": "Economics_20260312040935",
-    "created_date": "2026-03-12T04:09:35Z",
-    "last_updated": "2026-03-12T04:09:35Z",
-    "theme": "Economics",
-    "hypothesis": "The semiconductor crisis will drive European countries to invest in domestic semiconductor production, reducing dependency on US and Asian technology.",
-    "confidence_score": 0.8,
-    "supporting_signals": [
-      "Strategic vulnerability of Europe due to semiconductor dependency.",
-      "Potential for Europe to strengthen its tech independence."
-    ],
-    "counter_signals": [
-      "High initial investment costs and time required for semiconductor production.",
-      "Potential lack of political will or coordination among European countries."
-    ],
-    "status": "active"
-  },
-  {
-    "id": "Technology_20260312040935",
-    "created_date": "2026-03-12T04:09:35Z",
-    "last_updated": "2026-03-12T04:09:35Z",
+    "id": "Technology_20260312080529",
+    "created_date": "2026-03-12T08:05:29Z",
+    "last_updated": "2026-03-12T08:05:29Z",
     "theme": "Technology",
-    "hypothesis": "The development of synthetic diamond semiconductors will position Europe as a leader in power electronics, reducing reliance on traditional semiconductor markets.",
-    "confidence_score": 0.75,
-    "supporting_signals": [
-      "Diamfab's initiative is supported by significant funding.",
-      "Potential for Europe to strengthen its tech independence."
-    ],
-    "counter_signals": [
-      "Challenges in scaling up production and market adoption.",
-      "Competition from established semiconductor manufacturers."
-    ],
-    "status": "active"
-  },
-  {
-    "id": "IndustrialTransformation_20260312040935",
-    "created_date": "2026-03-12T04:09:35Z",
-    "last_updated": "2026-03-12T04:09:35Z",
-    "theme": "Industrial Transformation",
-    "hypothesis": "The integration of robotics and AI in European manufacturing will lead to significant productivity gains and labor market shifts.",
-    "confidence_score": 0.7,
-    "supporting_signals": [
-      "Potential for robotics to disrupt traditional labor markets.",
-      "Increased focus on reducing dependency on Asian and American tech giants."
-    ],
-    "counter_signals": [
-      "Resistance from labor unions and potential regulatory hurdles.",
-      "Initial costs and integration challenges for adopting new technologies."
-    ],
-    "status": "active"
-  },
-  {
-    "id": "Geopolitics_20260312041451",
-    "created_date": "2026-03-12T04:14:51Z",
-    "last_updated": "2026-03-12T04:14:51Z",
-    "theme": "Geopolitics",
-    "hypothesis": "The US military presence in the Caribbean will lead to increased geopolitical tensions and potential disruptions in global oil markets, particularly affecting countries reliant on Venezuelan oil.",
-    "confidence_score": 0.7,
-    "supporting_signals": [
-      "US military deployment around Venezuela is the largest since the Cuban Missile Crisis.",
-      "Russia's provision of modern air defense systems to Venezuela.",
-      "China's strategic partnership with Venezuela."
-    ],
-    "counter_signals": [
-      "Diplomatic efforts may de-escalate tensions and stabilize oil markets.",
-      "Alternative oil supply sources could mitigate potential disruptions."
-    ],
-    "status": "active"
-  },
-  {
-    "id": "Technology_20260312041451",
-    "created_date": "2026-03-12T04:14:51Z",
-    "last_updated": "2026-03-12T04:14:51Z",
-    "theme": "Technology",
-    "hypothesis": "India's emergence as a global AI hub will drive significant growth in its technology sector, positioning it as a key player in the global tech industry.",
-    "confidence_score": 0.8,
-    "supporting_signals": [
-      "Google's substantial investment in India's AI development.",
-      "India's strategic positioning as a global AI leader."
-    ],
-    "counter_signals": [
-      "Potential regulatory challenges and infrastructure limitations in India.",
-      "Competition from established tech hubs like the US and China."
-    ],
-    "status": "active"
-  },
-  {
-    "id": "FinancialMarkets_20260312041451",
-    "created_date": "2026-03-12T04:14:51Z",
-    "last_updated": "2026-03-12T04:14:51Z",
-    "theme": "Financial Markets",
-    "hypothesis": "China's ban on foreign AI chips will lead to increased domestic production and innovation in the semiconductor industry, potentially reshaping global supply chains.",
-    "confidence_score": 0.75,
-    "supporting_signals": [
-      "China's move towards chip autonomy indicates a shift towards technological self-reliance.",
-      "Nvidia's market share in China has plummeted due to the ban."
-    ],
-    "counter_signals": [
-      "Potential challenges in rapidly scaling domestic chip production.",
-      "International diplomatic efforts may ease tensions and restore market access."
-    ],
-    "status": "active"
-  },
-  {
-    "id": "Geopolitics_20260312042022",
-    "created_date": "2026-03-12T04:20:22Z",
-    "last_updated": "2026-03-12T04:20:22Z",
-    "theme": "Geopolitics",
-    "hypothesis": "The U.S. strategic shift towards Asia will lead to increased defense spending and military alliances in Europe, as European countries seek to bolster their own security capabilities.",
-    "confidence_score": 0.7,
-    "supporting_signals": [
-      "Russia's nuclear advancements could destabilize NATO's strategic balance.",
-      "The U.S. is shifting its strategic focus towards Asia and China.",
-      "Europe may need to increase its self-defense capabilities."
-    ],
-    "counter_signals": [
-      "Potential diplomatic resolutions could reduce the need for increased defense spending.",
-      "Economic constraints in Europe might limit defense budget expansions."
-    ],
-    "status": "active"
-  },
-  {
-    "id": "Economics_20260312042022",
-    "created_date": "2026-03-12T04:20:22Z",
-    "last_updated": "2026-03-12T04:20:22Z",
-    "theme": "Economics",
-    "hypothesis": "The economic strain from energy supply disruptions and military spending in Europe will lead to increased fiscal deficits, impacting European bond markets and potentially leading to higher yields.",
-    "confidence_score": 0.65,
-    "supporting_signals": [
-      "Europe faces economic strain from energy supply disruptions and military spending.",
-      "Germany's energy strategy is impacting French competitiveness."
-    ],
-    "counter_signals": [
-      "Potential for EU-wide fiscal policies to mitigate individual country deficits.",
-      "A rapid resolution to geopolitical tensions could stabilize energy supplies."
-    ],
-    "status": "active"
-  },
-  {
-    "id": "FinancialMarkets_20260312042022",
-    "created_date": "2026-03-12T04:20:22Z",
-    "last_updated": "2026-03-12T04:20:22Z",
-    "theme": "Financial Markets",
-    "hypothesis": "The volatility in the cryptocurrency market driven by the unwinding of the yen carry trade will lead to increased regulatory scrutiny and potential new regulations, impacting crypto market dynamics.",
-    "confidence_score": 0.75,
-    "supporting_signals": [
-      "Massive liquidations occurred in the crypto market due to a Yen carry trade crisis.",
-      "The crypto market remains highly volatile and susceptible to systemic risks."
-    ],
-    "counter_signals": [
-      "Existing regulatory frameworks may already address some concerns.",
-      "The crypto market could stabilize independently without regulatory intervention."
-    ],
-    "status": "active"
-  },
-  {
-    "id": "Technology_20260312042022",
-    "created_date": "2026-03-12T04:20:22Z",
-    "last_updated": "2026-03-12T04:20:22Z",
-    "theme": "Technology",
-    "hypothesis": "The departure of key AI figures from major tech companies to start new ventures will lead to increased innovation and competition in the AI sector, potentially disrupting existing market leaders.",
-    "confidence_score": 0.7,
-    "supporting_signals": [
-      "Yann LeCun left Meta Platforms to start a new AI venture.",
-      "Strategic shifts in AI focus at major tech companies."
-    ],
-    "counter_signals": [
-      "Established companies may quickly adapt to new innovations.",
-      "New ventures could face challenges in scaling and market penetration."
-    ],
-    "status": "active"
-  },
-  {
-    "id": "Geopolitics_20260312042619",
-    "created_date": "2026-03-12T04:26:19Z",
-    "last_updated": "2026-03-12T04:26:19Z",
-    "theme": "Geopolitics",
-    "hypothesis": "Italy's demand for national ownership of its gold reserves could lead to increased tensions within the Eurozone, potentially impacting the stability of the Euro.",
-    "confidence_score": 0.6,
-    "supporting_signals": [
-      "Italy's claim over 300 billion euros in gold reserves.",
-      "Potential challenge to the Eurozone's monetary unity."
-    ],
-    "counter_signals": [
-      "The European Central Bank's potential measures to maintain unity.",
-      "Historical resilience of the Eurozone to internal challenges."
-    ],
-    "status": "active"
-  },
-  {
-    "id": "Technology_20260312042619",
-    "created_date": "2026-03-12T04:26:19Z",
-    "last_updated": "2026-03-12T04:26:19Z",
-    "theme": "Technology",
-    "hypothesis": "China's leadership in autonomous flying taxis will accelerate global urban mobility transformation, potentially setting new international standards and influencing global regulatory frameworks.",
-    "confidence_score": 0.7,
-    "supporting_signals": [
-      "China's authorization and commercial deployment of autonomous flying taxis.",
-      "China's leadership in urban mobility technology could influence global standards."
-    ],
-    "counter_signals": [
-      "Potential regulatory challenges in other countries.",
-      "Insurance companies' hesitation to cover AI-driven technologies."
-    ],
-    "status": "active"
-  },
-  {
-    "id": "Economics_20260312042619",
-    "created_date": "2026-03-12T04:26:19Z",
-    "last_updated": "2026-03-12T04:26:19Z",
-    "theme": "Economics",
-    "hypothesis": "The Federal Reserve's continued financial interventions indicate persistent instability in the US banking sector, potentially leading to increased regulatory scrutiny and reform.",
-    "confidence_score": 0.65,
-    "supporting_signals": [
-      "The Federal Reserve's substantial financial interventions.",
-      "Ongoing reliance on central bank interventions to maintain financial stability."
-    ],
-    "counter_signals": [
-      "Potential stabilization of the banking sector with successful interventions.",
-      "Existing regulatory frameworks may prove sufficient without major reforms."
-    ],
-    "status": "active"
-  },
-  {
-    "id": "EnergyCommodities_20260312043215",
-    "created_date": "2026-03-12T04:32:15Z",
-    "last_updated": "2026-03-12T04:32:15Z",
-    "theme": "Energy & Commodities",
-    "hypothesis": "Samsung's development of silver-based solid-state batteries will increase demand for silver, impacting its market dynamics and potentially leading to higher prices.",
-    "confidence_score": 0.7,
-    "supporting_signals": [
-      "Samsung's battery innovation could shift the balance in energy storage technology.",
-      "Increased demand for silver may impact its price and availability."
-    ],
-    "counter_signals": [
-      "Technological advancements could lead to alternative materials reducing silver demand.",
-      "Market volatility and economic downturns could suppress commodity prices."
-    ],
-    "status": "active"
-  },
-  {
-    "id": "Geopolitics_20260312043215",
-    "created_date": "2026-03-12T04:32:15Z",
-    "last_updated": "2026-03-12T04:32:15Z",
-    "theme": "Geopolitics",
-    "hypothesis": "The US maritime blockade against Venezuela will lead to sustained volatility in global oil markets, impacting oil-dependent economies and energy stocks.",
-    "confidence_score": 0.8,
-    "supporting_signals": [
-      "US actions may lead to sustained volatility in global oil markets.",
-      "The use of naval power in economic sanctions indicates a shift towards more aggressive enforcement strategies."
-    ],
-    "counter_signals": [
-      "Alternative oil supplies may mitigate the impact of reduced Venezuelan exports.",
-      "Diplomatic resolutions could ease tensions and stabilize markets."
-    ],
-    "status": "active"
-  },
-  {
-    "id": "Technology_20260312043215",
-    "created_date": "2026-03-12T04:32:15Z",
-    "last_updated": "2026-03-12T04:32:15Z",
-    "theme": "Technology",
-    "hypothesis": "The EU's regulatory actions against digital platforms will increase compliance costs and operational challenges, impacting tech companies' profitability in the region.",
-    "confidence_score": 0.75,
-    "supporting_signals": [
-      "The EU is asserting its regulatory power over global digital platforms.",
-      "EU's regulatory actions may influence digital platform operations and compliance costs."
-    ],
-    "counter_signals": [
-      "Tech companies may adapt quickly to new regulations, minimizing impact.",
-      "Potential for regulatory rollback or easing in response to economic pressures."
-    ],
-    "status": "active"
-  },
-  {
-    "id": "Geopolitics_20260312043945",
-    "created_date": "2026-03-12T04:39:45Z",
-    "last_updated": "2026-03-12T04:39:45Z",
-    "theme": "Geopolitics",
-    "hypothesis": "The strategic industrial alliance between Taiwan and Japan will enhance their technological and economic influence in Asia, potentially challenging China's regional dominance.",
-    "confidence_score": 0.7,
-    "supporting_signals": [
-      "Strategic industrial realignment between Taiwan and Japan.",
-      "Asia's increasing economic influence through resource control."
-    ],
-    "counter_signals": [
-      "China's control over critical industrial resources and components.",
-      "Increased geopolitical tension in the South China Sea."
-    ],
-    "status": "active"
-  },
-  {
-    "id": "EnergyCommodities_20260312043945",
-    "created_date": "2026-03-12T04:39:45Z",
-    "last_updated": "2026-03-12T04:39:45Z",
-    "theme": "Energy & Commodities",
-    "hypothesis": "The use of Bitcoin as a settlement mechanism for energy distribution between the U.S. and Russia will lead to increased adoption of cryptocurrencies in global energy markets.",
-    "confidence_score": 0.65,
-    "supporting_signals": [
-      "Bitcoin used for energy settlements between U.S. and Russia.",
-      "Bitcoin's role in geopolitical energy agreements."
-    ],
-    "counter_signals": [
-      "Potential regulatory challenges and volatility associated with Bitcoin.",
-      "Traditional energy markets and financial systems may resist cryptocurrency integration."
-    ],
-    "status": "active"
-  },
-  {
-    "id": "IndustrialTransformation_20260312043945",
-    "created_date": "2026-03-12T04:39:45Z",
-    "last_updated": "2026-03-12T04:39:45Z",
-    "theme": "Industrial Transformation",
-    "hypothesis": "The development of chrysopoièse, allowing gold production through nuclear fusion, will disrupt traditional gold markets and drive advancements in nuclear technology.",
-    "confidence_score": 0.6,
-    "supporting_signals": [
-      "Chrysopoièse transforms mercury into gold using nuclear fusion.",
-      "Fusion reactors become more profitable by producing precious metals."
-    ],
-    "counter_signals": [
-      "Potential regulatory and environmental concerns regarding nuclear fusion.",
-      "Market resistance to synthetic gold impacting its perceived value."
-    ],
-    "status": "active"
-  },
-  {
-    "id": "MilitaryDefense_20260312043945",
-    "created_date": "2026-03-12T04:39:45Z",
-    "last_updated": "2026-03-12T04:39:45Z",
-    "theme": "Military & Defense",
-    "hypothesis": "China's military maneuvers around Taiwan will lead to increased regional defense spending and shifts in military alliances, impacting global defense markets.",
-    "confidence_score": 0.75,
-    "supporting_signals": [
-      "Increased military tension in the South China Sea.",
-      "China's strategic focus on regional dominance and testing US responses."
-    ],
-    "counter_signals": [
-      "Potential diplomatic resolutions reducing immediate military escalation.",
-      "Economic constraints limiting defense spending increases."
-    ],
-    "status": "active"
-  },
-  {
-    "id": "Geopolitics_20260312044704",
-    "created_date": "2026-03-12T04:47:04Z",
-    "last_updated": "2026-03-12T04:47:04Z",
-    "theme": "Geopolitics",
-    "hypothesis": "Canada's strategic pivot towards China and Qatar will alter North American trade dynamics, potentially reducing U.S. economic influence in the region.",
-    "confidence_score": 0.7,
-    "supporting_signals": [
-      "Canada's pivot could strain U.S.-Canada relations.",
-      "China's influence in North America is growing through economic ties with Canada."
-    ],
-    "counter_signals": [
-      "U.S. could retaliate with further economic measures against Canada.",
-      "Canada's economic ties with the U.S. are deeply entrenched and may resist change."
-    ],
-    "status": "active"
-  },
-  {
-    "id": "Technology_20260312044704",
-    "created_date": "2026-03-12T04:47:04Z",
-    "last_updated": "2026-03-12T04:47:04Z",
-    "theme": "Technology",
-    "hypothesis": "The development of sodium-ion batteries by CATL will disrupt the current lithium-ion battery market, impacting global supply chains and reducing dependency on lithium and cobalt.",
-    "confidence_score": 0.8,
-    "supporting_signals": [
-      "Sodium-ion batteries could disrupt current battery markets.",
-      "Shift towards alternative materials in EV production to reduce geopolitical dependencies."
-    ],
-    "counter_signals": [
-      "Sodium-ion technology may face technical or commercial challenges before widespread adoption.",
-      "Existing lithium-ion infrastructure and investments may slow the transition."
-    ],
-    "status": "active"
-  },
-  {
-    "id": "FinancialMarkets_20260312044704",
-    "created_date": "2026-03-12T04:47:04Z",
-    "last_updated": "2026-03-12T04:47:04Z",
-    "theme": "Financial Markets",
-    "hypothesis": "The Clarity Act's final approval will lead to increased institutional investment in digital assets, stabilizing and boosting the cryptocurrency markets.",
-    "confidence_score": 0.75,
-    "supporting_signals": [
-      "The Clarity Act seeks to clarify digital asset regulations in the U.S.",
-      "Regulatory clarity could attract more institutional investment in digital assets."
-    ],
-    "counter_signals": [
-      "Cryptocurrencies remain sensitive to geopolitical and regulatory news.",
-      "Potential for new regulations to impose restrictions that could limit growth."
-    ],
-    "status": "active"
-  },
-  {
-    "id": "Geopolitics_20260312045336",
-    "created_date": "2026-03-12T04:53:36Z",
-    "last_updated": "2026-03-12T04:53:36Z",
-    "theme": "Geopolitics",
-    "hypothesis": "The USA's 'Project Vault' initiative to secure rare earth minerals will lead to increased domestic production and reduced dependency on China, impacting global supply chains for technology and defense sectors.",
-    "confidence_score": 0.8,
-    "supporting_signals": [
-      "The U.S. plans to hold a 60-day reserve of critical minerals.",
-      "Increased U.S. investment in domestic mineral resources."
-    ],
-    "counter_signals": [
-      "China's export restrictions on strategic metals could still impact global markets.",
-      "Potential environmental and regulatory challenges in expanding U.S. mining operations."
-    ],
-    "status": "active"
-  },
-  {
-    "id": "Economics_20260312045336",
-    "created_date": "2026-03-12T04:53:36Z",
-    "last_updated": "2026-03-12T04:53:36Z",
-    "theme": "Economics",
-    "hypothesis": "China's efforts to promote the Renminbi as a global reserve currency will lead to shifts in global currency reserves and impact the valuation of the U.S. dollar.",
-    "confidence_score": 0.7,
-    "supporting_signals": [
-      "China's Renminbi reached its highest level against the dollar in 32 months.",
-      "China's strategic move to de-dollarize and promote a multipolar economic order."
-    ],
-    "counter_signals": [
-      "The U.S. dollar remains a dominant global currency with established trust and liquidity.",
-      "Potential geopolitical tensions could affect the adoption of the Renminbi."
-    ],
-    "status": "active"
-  },
-  {
-    "id": "EnergyCommodities_20260312045336",
-    "created_date": "2026-03-12T04:53:36Z",
-    "last_updated": "2026-03-12T04:53:36Z",
-    "theme": "Energy & Commodities",
-    "hypothesis": "The USA-India energy pact, redirecting Indian oil imports from Russia to the USA and Venezuela, will alter global oil supply dynamics and impact Russian energy revenues.",
-    "confidence_score": 0.75,
-    "supporting_signals": [
-      "The USA-India agreement includes $500 billion in goods, including hydrocarbons.",
-      "The shift in Indian oil imports could destabilize Russian energy revenues."
-    ],
-    "counter_signals": [
-      "Russia may find alternative markets for its oil exports.",
-      "Volatility in oil prices could affect the stability of the agreement."
-    ],
-    "status": "active"
-  },
-  {
-    "id": "Technology_20260312045336",
-    "created_date": "2026-03-12T04:53:36Z",
-    "last_updated": "2026-03-12T04:53:36Z",
-    "theme": "Technology",
-    "hypothesis": "Tesla's industrialization of dry electrode technology will lead to a competitive advantage in the electric vehicle market, impacting battery production standards and reducing energy consumption.",
+    "hypothesis": "Investir dans l'ETF ARK Autonomous Technology & Robotics (ARKQ) pourrait être intéressant en raison de la croissance de la technologie des véhicules autonomes en Chine.",
     "confidence_score": 0.85,
     "supporting_signals": [
-      "Tesla's dry electrode technology could redefine battery production standards.",
-      "Increased focus on securing technology supply chains."
+      {
+        "signal": "China's leadership in urban mobility technology could influence global standards.",
+        "source": "Octogone 74.pdf"
+      },
+      {
+        "signal": "China authorized commercial deployment of autonomous flying taxis.",
+        "source": "Octogone 74.pdf"
+      }
     ],
     "counter_signals": [
-      "Potential technological challenges in scaling production.",
-      "Competition from other battery technology advancements."
+      {
+        "signal": "Regulatory changes or safety concerns could delay the deployment of autonomous technologies.",
+        "source": "general"
+      },
+      {
+        "signal": "This hypothesis should be abandoned if there is a significant regulatory setback in the autonomous vehicle sector.",
+        "source": "general"
+      }
+    ],
+    "status": "active"
+  },
+  {
+    "id": "Economics_20260312080529",
+    "created_date": "2026-03-12T08:05:29Z",
+    "last_updated": "2026-03-12T08:05:29Z",
+    "theme": "Economics",
+    "hypothesis": "Investir dans l'ETF iShares MSCI India (INDA) pourrait être intéressant en raison de la croissance économique stimulée par l'investissement de l'Inde dans l'IA.",
+    "confidence_score": 0.75,
+    "supporting_signals": [
+      {
+        "signal": "India's focus on AI could drive significant economic growth and technological leadership.",
+        "source": "Octogone 72.pdf"
+      },
+      {
+        "signal": "India's rise as a global AI hub.",
+        "source": "Octogone 72.pdf"
+      }
+    ],
+    "counter_signals": [
+      {
+        "signal": "If India's AI initiatives do not translate into tangible economic benefits, the investment thesis could be weakened.",
+        "source": "general"
+      },
+      {
+        "signal": "This hypothesis should be abandoned if India's AI sector faces significant regulatory or infrastructural challenges.",
+        "source": "general"
+      }
+    ],
+    "status": "active"
+  },
+  {
+    "id": "Technology_20260312081120",
+    "created_date": "2026-03-12T08:11:20Z",
+    "last_updated": "2026-03-12T08:11:20Z",
+    "theme": "Technology",
+    "hypothesis": "Investir dans l'ETF Global X Cloud Computing (CLOU) pourrait être intéressant en raison des investissements massifs dans l'infrastructure IA par OpenAI, Oracle et NVIDIA, ce qui pourrait transformer le secteur du cloud computing.",
+    "confidence_score": 0.8,
+    "supporting_signals": [
+      {
+        "signal": "OpenAI et Oracle ont signé un contrat historique pour développer l'infrastructure IA.",
+        "source": "Octogone 69.pdf"
+      },
+      {
+        "signal": "NVIDIA et OpenAI ont un partenariat stratégique de 100 milliards de dollars pour l'infrastructure informatique.",
+        "source": "Octogone 69.pdf"
+      },
+      {
+        "signal": "Les investissements massifs dans l'IA indiquent une transformation rapide du secteur technologique.",
+        "source": "Octogone 69.pdf"
+      }
+    ],
+    "counter_signals": [
+      {
+        "signal": "Une régulation accrue du secteur technologique pourrait limiter la croissance des entreprises du cloud.",
+        "source": "general"
+      },
+      {
+        "signal": "Un ralentissement économique global pourrait réduire les dépenses en technologie.",
+        "source": "general"
+      },
+      {
+        "signal": "Ce scénario devrait être abandonné si Oracle ou NVIDIA rencontrent des difficultés financières majeures.",
+        "source": "general"
+      }
+    ],
+    "status": "active"
+  },
+  {
+    "id": "EnergyCommodities_20260312081120",
+    "created_date": "2026-03-12T08:11:20Z",
+    "last_updated": "2026-03-12T08:11:20Z",
+    "theme": "Energy & Commodities",
+    "hypothesis": "Investir dans l'ETF Global X Uranium (URA) pourrait être intéressant en raison de l'accord entre l'Iran et la Russie pour des installations nucléaires civiles, ce qui pourrait stimuler la demande en uranium.",
+    "confidence_score": 0.7,
+    "supporting_signals": [
+      {
+        "signal": "L'Iran et la Russie ont signé un accord pour des installations nucléaires civiles.",
+        "source": "Octogone 69.pdf"
+      },
+      {
+        "signal": "Les tensions géopolitiques peuvent pousser les pays à renforcer leur capacité énergétique nucléaire.",
+        "source": "Octogone 69.pdf"
+      },
+      {
+        "signal": "L'uranium est un élément clé pour les réacteurs nucléaires, et sa demande pourrait augmenter avec de nouveaux projets.",
+        "source": "Octogone 69.pdf"
+      }
+    ],
+    "counter_signals": [
+      {
+        "signal": "Les accords nucléaires pourraient être retardés par des sanctions internationales.",
+        "source": "general"
+      },
+      {
+        "signal": "Une avancée technologique dans les énergies renouvelables pourrait réduire l'intérêt pour l'énergie nucléaire.",
+        "source": "general"
+      },
+      {
+        "signal": "Ce scénario devrait être abandonné si l'accord Iran-Russie est annulé.",
+        "source": "general"
+      }
+    ],
+    "status": "active"
+  },
+  {
+    "id": "Economics_20260312081120",
+    "created_date": "2026-03-12T08:11:20Z",
+    "last_updated": "2026-03-12T08:11:20Z",
+    "theme": "Economics",
+    "hypothesis": "Investir dans l'ETF VanEck Vectors Rare Earth/Strategic Metals (REMX) pourrait être intéressant en raison de l'exploitation continue des ressources minérales en RDC, qui attire des intérêts économiques internationaux.",
+    "confidence_score": 0.75,
+    "supporting_signals": [
+      {
+        "signal": "La RDC est riche en minéraux, attirant des intérêts économiques internationaux.",
+        "source": "Octogone 69.pdf"
+      },
+      {
+        "signal": "La demande mondiale pour les métaux stratégiques et les terres rares reste élevée.",
+        "source": "Octogone 69.pdf"
+      },
+      {
+        "signal": "Les conflits en RDC n'ont pas dissuadé l'exploitation continue des ressources.",
+        "source": "Octogone 69.pdf"
+      }
+    ],
+    "counter_signals": [
+      {
+        "signal": "Les conflits en RDC pourraient perturber l'approvisionnement en minéraux.",
+        "source": "general"
+      },
+      {
+        "signal": "Des alternatives technologiques aux métaux rares pourraient réduire la demande.",
+        "source": "general"
+      },
+      {
+        "signal": "Ce scénario devrait être abandonné si une résolution pacifique en RDC limite l'exploitation minière.",
+        "source": "general"
+      }
+    ],
+    "status": "active"
+  },
+  {
+    "id": "Geopolitics_20260312081139",
+    "created_date": "2026-03-12T08:11:39Z",
+    "last_updated": "2026-03-12T08:11:39Z",
+    "theme": "Geopolitics",
+    "hypothesis": "Investir dans l'ETF iShares MSCI Israel (EIS) pourrait être intéressant en raison de la pression internationale pour la désescalade du conflit à Gaza, ce qui pourrait stabiliser l'économie israélienne.",
+    "confidence_score": 0.7,
+    "supporting_signals": [
+      {
+        "signal": "International pressure on Israel to de-escalate conflict in Gaza.",
+        "source": "Octogone 70.pdf"
+      },
+      {
+        "signal": "Ceasefire agreement in Gaza mediated by the US, Qatar, Egypt, and Turkey.",
+        "source": "Octogone 70.pdf"
+      }
+    ],
+    "counter_signals": [
+      {
+        "signal": "Potential resurgence of conflict if ceasefire terms are violated, leading to renewed instability.",
+        "source": "general"
+      },
+      {
+        "signal": "Economic sanctions on Israel could be imposed if international pressure is not heeded.",
+        "source": "general"
+      },
+      {
+        "signal": "This hypothesis should be abandoned if major international actors withdraw support for the ceasefire.",
+        "source": "general"
+      }
+    ],
+    "status": "active"
+  },
+  {
+    "id": "Economics_20260312081139",
+    "created_date": "2026-03-12T08:11:39Z",
+    "last_updated": "2026-03-12T08:11:39Z",
+    "theme": "Economics",
+    "hypothesis": "Investir dans l'ETF SPDR Gold Shares (GLD) pourrait être intéressant en raison de la perte de confiance dans le dollar américain et l'augmentation de la demande pour l'or comme valeur refuge.",
+    "confidence_score": 0.8,
+    "supporting_signals": [
+      {
+        "signal": "Flight to gold and Bitcoin due to loss of confidence in the dollar.",
+        "source": "Octogone 70.pdf"
+      },
+      {
+        "signal": "Gold prices have surged nearly 50% since September 2023.",
+        "source": "Octogone 70.pdf"
+      }
+    ],
+    "counter_signals": [
+      {
+        "signal": "A sudden recovery in the US dollar could reverse the trend in gold demand.",
+        "source": "general"
+      },
+      {
+        "signal": "Central bank interventions to stabilize currencies could impact gold prices negatively.",
+        "source": "general"
+      },
+      {
+        "signal": "This hypothesis should be abandoned if US economic indicators show strong recovery, boosting dollar confidence.",
+        "source": "general"
+      }
+    ],
+    "status": "active"
+  },
+  {
+    "id": "IndustrialTransformation_20260312081139",
+    "created_date": "2026-03-12T08:11:39Z",
+    "last_updated": "2026-03-12T08:11:39Z",
+    "theme": "Industrial Transformation",
+    "hypothesis": "Investir dans l'ETF Global X Lithium & Battery Tech (LIT) pourrait être intéressant en raison des innovations américaines dans l'extraction du lithium, promettant des méthodes plus propres et moins coûteuses.",
+    "confidence_score": 0.75,
+    "supporting_signals": [
+      {
+        "signal": "American innovation promises cleaner and cheaper lithium extraction.",
+        "source": "Octogone 70.pdf"
+      },
+      {
+        "signal": "Flash Joule Heating could revolutionize lithium extraction.",
+        "source": "Octogone 70.pdf"
+      }
+    ],
+    "counter_signals": [
+      {
+        "signal": "Technological adoption may be slower than expected, delaying benefits.",
+        "source": "general"
+      },
+      {
+        "signal": "Competing technologies could emerge, diminishing the impact of Flash Joule Heating.",
+        "source": "general"
+      },
+      {
+        "signal": "This hypothesis should be abandoned if major lithium producers do not adopt the new technology.",
+        "source": "general"
+      }
+    ],
+    "status": "active"
+  },
+  {
+    "id": "Geopolitics_20260312081202",
+    "created_date": "2026-03-12T08:12:02Z",
+    "last_updated": "2026-03-12T08:12:02Z",
+    "theme": "Geopolitics",
+    "hypothesis": "Investir dans Chevron (CVX) pourrait être intéressant en raison de l'intérêt stratégique des États-Unis pour les réserves pétrolières du Venezuela, ce qui pourrait renforcer la position de Chevron en Amérique Latine.",
+    "confidence_score": 0.7,
+    "supporting_signals": [
+      {
+        "signal": "U.S. strategic interest in Venezuelan oil reserves.",
+        "source": "Octogone 71.pdf"
+      },
+      {
+        "signal": "Potential for increased U.S. involvement in Venezuelan affairs.",
+        "source": "Octogone 71.pdf"
+      },
+      {
+        "signal": "Chevron's existing operations in Venezuela.",
+        "source": "Octogone 71.pdf"
+      }
+    ],
+    "counter_signals": [
+      {
+        "signal": "Political instability in Venezuela could disrupt operations.",
+        "source": "general"
+      },
+      {
+        "signal": "Sanctions on Venezuela might limit U.S. companies' ability to operate.",
+        "source": "general"
+      },
+      {
+        "signal": "This hypothesis should be abandoned if U.S. policy shifts away from regime change in Venezuela.",
+        "source": "general"
+      }
+    ],
+    "status": "active"
+  },
+  {
+    "id": "Technology_20260312081202",
+    "created_date": "2026-03-12T08:12:02Z",
+    "last_updated": "2026-03-12T08:12:02Z",
+    "theme": "Technology",
+    "hypothesis": "Investir dans Diamfab pourrait être intéressant en raison de sa capacité à réduire la dépendance européenne aux géants technologiques asiatiques et américains grâce à ses semi-conducteurs en diamant synthétique.",
+    "confidence_score": 0.75,
+    "supporting_signals": [
+      {
+        "signal": "Europe's strategic vulnerability due to semiconductor dependency.",
+        "source": "Octogone 71.pdf"
+      },
+      {
+        "signal": "Diamfab's initiative is supported by an 8.7 million euro funding round.",
+        "source": "Octogone 71.pdf"
+      },
+      {
+        "signal": "Increased focus on reducing dependency on Asian and American tech giants.",
+        "source": "Octogone 71.pdf"
+      }
+    ],
+    "counter_signals": [
+      {
+        "signal": "High competition from established semiconductor companies could limit market entry.",
+        "source": "general"
+      },
+      {
+        "signal": "Technological challenges in scaling synthetic diamond production could delay commercialization.",
+        "source": "general"
+      },
+      {
+        "signal": "This hypothesis should be abandoned if European policy shifts towards increased tech imports.",
+        "source": "general"
+      }
+    ],
+    "status": "active"
+  },
+  {
+    "id": "IndustrialTransformation_20260312081202",
+    "created_date": "2026-03-12T08:12:02Z",
+    "last_updated": "2026-03-12T08:12:02Z",
+    "theme": "Industrial Transformation",
+    "hypothesis": "Investir dans l'ETF iShares MSCI Germany (EWG) pourrait être intéressant en raison de la pression pour l'innovation et la réforme industrielle en Allemagne face à la crise des semi-conducteurs.",
+    "confidence_score": 0.7,
+    "supporting_signals": [
+      {
+        "signal": "Germany faces a major industrial crisis.",
+        "source": "Octogone 71.pdf"
+      },
+      {
+        "signal": "Volkswagen suspended production due to semiconductor shortages.",
+        "source": "Octogone 71.pdf"
+      },
+      {
+        "signal": "Need for Europe to reassess its industrial strategy and reduce dependencies.",
+        "source": "Octogone 71.pdf"
+      }
+    ],
+    "counter_signals": [
+      {
+        "signal": "Prolonged semiconductor shortages could lead to sustained production issues.",
+        "source": "general"
+      },
+      {
+        "signal": "Failure to implement effective industrial reforms could limit recovery.",
+        "source": "general"
+      },
+      {
+        "signal": "This hypothesis should be abandoned if Germany fails to secure semiconductor supply chains.",
+        "source": "general"
+      }
+    ],
+    "status": "active"
+  },
+  {
+    "id": "Geopolitics_20260312081235",
+    "created_date": "2026-03-12T08:12:35Z",
+    "last_updated": "2026-03-12T08:12:35Z",
+    "theme": "Geopolitics",
+    "hypothesis": "Investir dans Rosneft (ROSN.MM) pourrait être intéressant en raison du soutien militaire et stratégique de la Russie au Venezuela, renforçant leur partenariat énergétique.",
+    "confidence_score": 0.65,
+    "supporting_signals": [
+      {
+        "signal": "Russia provides Venezuela with modern air defense systems.",
+        "source": "Octogone 72.pdf"
+      },
+      {
+        "signal": "Venezuela holds the world's largest oil reserves.",
+        "source": "Octogone 72.pdf"
+      },
+      {
+        "signal": "Strategic interest in Venezuela's oil reserves could lead to prolonged regional instability.",
+        "source": "Octogone 72.pdf"
+      }
+    ],
+    "counter_signals": [
+      {
+        "signal": "US military operations could lead to sanctions impacting Rosneft's operations in Venezuela.",
+        "source": "general"
+      },
+      {
+        "signal": "A regime change in Venezuela could disrupt existing agreements with Russian companies.",
+        "source": "general"
+      },
+      {
+        "signal": "This hypothesis should be abandoned if the US succeeds in regime change without Russian intervention.",
+        "source": "general"
+      }
+    ],
+    "status": "active"
+  },
+  {
+    "id": "Technology_20260312081235",
+    "created_date": "2026-03-12T08:12:35Z",
+    "last_updated": "2026-03-12T08:12:35Z",
+    "theme": "Technology",
+    "hypothesis": "Investir dans l'ETF KraneShares CSI China Internet (KWEB) pourrait être intéressant en raison de la poussée de la Chine vers l'autonomie technologique avec l'interdiction des puces AI étrangères.",
+    "confidence_score": 0.7,
+    "supporting_signals": [
+      {
+        "signal": "China bans foreign AI chips from state data centers.",
+        "source": "Octogone 72.pdf"
+      },
+      {
+        "signal": "China's move towards chip autonomy indicates a shift towards technological self-reliance.",
+        "source": "Octogone 72.pdf"
+      },
+      {
+        "signal": "Increased focus on domestic technology development in China.",
+        "source": "Octogone 72.pdf"
+      }
+    ],
+    "counter_signals": [
+      {
+        "signal": "Potential backlash from international markets could affect Chinese tech stocks.",
+        "source": "general"
+      },
+      {
+        "signal": "Regulatory changes in China could impact the operational environment for tech firms.",
+        "source": "general"
+      },
+      {
+        "signal": "This hypothesis should be abandoned if China reverses its ban on foreign AI chips.",
+        "source": "general"
+      }
+    ],
+    "status": "active"
+  },
+  {
+    "id": "Economics_20260312081235",
+    "created_date": "2026-03-12T08:12:35Z",
+    "last_updated": "2026-03-12T08:12:35Z",
+    "theme": "Economics",
+    "hypothesis": "Investir dans Reliance Industries (RELIANCE.NS) pourrait être intéressant en raison de l'essor de l'Inde en tant que hub mondial de l'IA, soutenu par d'importants investissements de Google.",
+    "confidence_score": 0.75,
+    "supporting_signals": [
+      {
+        "signal": "India receives a $15 billion investment from Google for an AI hub.",
+        "source": "Octogone 72.pdf"
+      },
+      {
+        "signal": "India's AI hub is expected to create 180,000 jobs.",
+        "source": "Octogone 72.pdf"
+      },
+      {
+        "signal": "India's strategic positioning as a global AI leader.",
+        "source": "Octogone 72.pdf"
+      }
+    ],
+    "counter_signals": [
+      {
+        "signal": "Potential regulatory hurdles in India could slow AI sector growth.",
+        "source": "general"
+      },
+      {
+        "signal": "Global economic downturns could impact foreign investments in India.",
+        "source": "general"
+      },
+      {
+        "signal": "This hypothesis should be abandoned if Google's investment plans in India are significantly reduced or delayed.",
+        "source": "general"
+      }
+    ],
+    "status": "active"
+  },
+  {
+    "id": "Geopolitics_20260312081311",
+    "created_date": "2026-03-12T08:13:11Z",
+    "last_updated": "2026-03-12T08:13:11Z",
+    "theme": "Geopolitics",
+    "hypothesis": "Investir dans l'ETF iShares MSCI Japan (EWJ) pourrait être intéressant en raison de la montée des tensions militaires entre le Japon et la Chine, qui pourraient conduire à une augmentation des dépenses de défense au Japon.",
+    "confidence_score": 0.7,
+    "supporting_signals": [
+      {
+        "signal": "Japan considers military intervention if Taiwan is threatened.",
+        "source": "Octogone 73.pdf"
+      },
+      {
+        "signal": "Sanae Takaichi's statements could lead to a revision of Japan's defense doctrine.",
+        "source": "Octogone 73.pdf"
+      }
+    ],
+    "counter_signals": [
+      {
+        "signal": "If diplomatic resolutions reduce tensions, Japan may not increase defense spending significantly.",
+        "source": "general"
+      },
+      {
+        "signal": "Economic downturns could limit Japan's ability to increase its defense budget.",
+        "source": "general"
+      },
+      {
+        "signal": "This hypothesis should be abandoned if Japan publicly announces a reduction in defense spending plans.",
+        "source": "general"
+      }
+    ],
+    "status": "active"
+  },
+  {
+    "id": "Economics_20260312081311",
+    "created_date": "2026-03-12T08:13:11Z",
+    "last_updated": "2026-03-12T08:13:11Z",
+    "theme": "Economics",
+    "hypothesis": "Investir dans l'ETF Global X MSCI SuperDividend EAFE (EFAS) pourrait être intéressant en raison des tensions économiques intra-européennes exacerbées par les différences de politique énergétique entre l'Allemagne et la France.",
+    "confidence_score": 0.65,
+    "supporting_signals": [
+      {
+        "signal": "Germany's energy subsidies are affecting French industry competitiveness.",
+        "source": "Octogone 73.pdf"
+      },
+      {
+        "signal": "Europe faces economic strain from energy supply disruptions and military spending.",
+        "source": "Octogone 73.pdf"
+      }
+    ],
+    "counter_signals": [
+      {
+        "signal": "If European countries resolve their energy policy differences, economic tensions may decrease.",
+        "source": "general"
+      },
+      {
+        "signal": "A significant economic recovery in Europe could reduce the attractiveness of high-dividend strategies.",
+        "source": "general"
+      },
+      {
+        "signal": "This hypothesis should be abandoned if European energy policy differences are resolved and economic cohesion improves.",
+        "source": "general"
+      }
+    ],
+    "status": "active"
+  },
+  {
+    "id": "FinancialMarkets_20260312081311",
+    "created_date": "2026-03-12T08:13:11Z",
+    "last_updated": "2026-03-12T08:13:11Z",
+    "theme": "Financial Markets",
+    "hypothesis": "Investir dans Grayscale Bitcoin Trust (GBTC) pourrait être intéressant en raison de la volatilité actuelle du marché des cryptomonnaies, qui pourrait présenter des opportunités d'achat à bas prix.",
+    "confidence_score": 0.6,
+    "supporting_signals": [
+      {
+        "signal": "Massive liquidations occurred in the crypto market due to a Yen carry trade crisis.",
+        "source": "Octogone 73.pdf"
+      },
+      {
+        "signal": "Cryptocurrency markets faced a $1.91 billion liquidation.",
+        "source": "Octogone 73.pdf"
+      }
+    ],
+    "counter_signals": [
+      {
+        "signal": "If regulatory pressures increase, the cryptocurrency market could face further declines.",
+        "source": "general"
+      },
+      {
+        "signal": "Continued lack of institutional confidence could prolong the bear market.",
+        "source": "general"
+      },
+      {
+        "signal": "This hypothesis should be abandoned if Bitcoin prices fall below key support levels, indicating further declines.",
+        "source": "general"
+      }
+    ],
+    "status": "active"
+  },
+  {
+    "id": "Geopolitics_20260312081352",
+    "created_date": "2026-03-12T08:13:52Z",
+    "last_updated": "2026-03-12T08:13:52Z",
+    "theme": "Geopolitics",
+    "hypothesis": "Investir dans l'ETF iShares MSCI Europe Financials (EUFN) pourrait être intéressant en raison de la demande de l'Italie pour la propriété nationale de ses réserves d'or, ce qui pourrait influencer la stabilité financière et la politique monétaire de la zone euro.",
+    "confidence_score": 0.65,
+    "supporting_signals": [
+      {
+        "signal": "Italy's move could challenge the Eurozone's monetary unity.",
+        "source": "Octogone 74.pdf"
+      },
+      {
+        "signal": "Potential shift in NATO's defensive posture to include preventive actions.",
+        "source": "Octogone 74.pdf"
+      },
+      {
+        "signal": "Growing tensions in Eastern Europe regarding security measures.",
+        "source": "Octogone 74.pdf"
+      }
+    ],
+    "counter_signals": [
+      {
+        "signal": "If the European Central Bank successfully mediates Italy's demands, the potential volatility might be mitigated.",
+        "source": "general"
+      },
+      {
+        "signal": "If geopolitical tensions de-escalate, the expected volatility in financial markets might not materialize.",
+        "source": "general"
+      },
+      {
+        "signal": "This hypothesis should be abandoned if Italy retracts its demand for national ownership of its gold reserves.",
+        "source": "general"
+      }
+    ],
+    "status": "active"
+  },
+  {
+    "id": "Technology_20260312081352",
+    "created_date": "2026-03-12T08:13:52Z",
+    "last_updated": "2026-03-12T08:13:52Z",
+    "theme": "Technology",
+    "hypothesis": "Investir dans Ehang Holdings (EH) pourrait être intéressant en raison de la commercialisation pionnière par la Chine des taxis volants autonomes, ce qui pourrait positionner Ehang en tant que leader mondial dans la mobilité urbaine.",
+    "confidence_score": 0.7,
+    "supporting_signals": [
+      {
+        "signal": "China's leadership in urban mobility technology could influence global standards.",
+        "source": "Octogone 74.pdf"
+      },
+      {
+        "signal": "China leads in the commercialization of autonomous flying taxis.",
+        "source": "Octogone 74.pdf"
+      },
+      {
+        "signal": "Advanced battery technology is crucial for EVTOL success.",
+        "source": "Octogone 74.pdf"
+      }
+    ],
+    "counter_signals": [
+      {
+        "signal": "If other countries do not follow China's lead in regulatory approval, global expansion might be limited.",
+        "source": "general"
+      },
+      {
+        "signal": "If insurance companies continue to refuse coverage, it might hinder market adoption.",
+        "source": "Octogone 74.pdf"
+      },
+      {
+        "signal": "This hypothesis should be abandoned if Ehang faces significant technical or regulatory setbacks.",
+        "source": "general"
+      }
+    ],
+    "status": "active"
+  },
+  {
+    "id": "Economics_20260312081352",
+    "created_date": "2026-03-12T08:13:52Z",
+    "last_updated": "2026-03-12T08:13:52Z",
+    "theme": "Economics",
+    "hypothesis": "Investir dans l'ETF Global X Robotics & Artificial Intelligence (BOTZ) pourrait être intéressant en raison de l'orientation d'AWS vers des solutions de puces AI plus efficaces, ce qui pourrait stimuler l'adoption de l'IA dans diverses industries.",
+    "confidence_score": 0.75,
+    "supporting_signals": [
+      {
+        "signal": "AWS's strategy could reduce operational costs for AI-driven businesses.",
+        "source": "Octogone 74.pdf"
+      },
+      {
+        "signal": "AWS challenges Nvidia's dominance in AI chip market.",
+        "source": "Octogone 74.pdf"
+      },
+      {
+        "signal": "Advanced battery technology is crucial for EVTOL success.",
+        "source": "Octogone 74.pdf"
+      }
+    ],
+    "counter_signals": [
+      {
+        "signal": "If Nvidia responds with more competitive pricing or technology, AWS's advantage might be reduced.",
+        "source": "general"
+      },
+      {
+        "signal": "If regulatory challenges arise regarding AI technologies, adoption might slow.",
+        "source": "general"
+      },
+      {
+        "signal": "This hypothesis should be abandoned if AWS's Tranium 3 chip fails to gain market traction.",
+        "source": "general"
+      }
+    ],
+    "status": "active"
+  },
+  {
+    "id": "EnergyCommodities_20260312081439",
+    "created_date": "2026-03-12T08:14:39Z",
+    "last_updated": "2026-03-12T08:14:39Z",
+    "theme": "Energy & Commodities",
+    "hypothesis": "Investir dans Wheaton Precious Metals Corp (WPM) pourrait être intéressant en raison de l'augmentation potentielle de la demande d'argent pour les batteries solides à base d'argent développées par Samsung.",
+    "confidence_score": 0.7,
+    "supporting_signals": [
+      {
+        "signal": "Samsung's development of silver-based solid-state batteries represents a significant shift in energy technology.",
+        "source": "Octogone 75.pdf"
+      },
+      {
+        "signal": "Increased demand for silver may impact its price and availability.",
+        "source": "Octogone 75.pdf"
+      }
+    ],
+    "counter_signals": [
+      {
+        "signal": "If silver prices do not increase as expected due to alternative materials being developed, the hypothesis may not hold.",
+        "source": "general"
+      },
+      {
+        "signal": "Technological challenges in mass production of silver-based batteries could delay market impact.",
+        "source": "general"
+      },
+      {
+        "signal": "This hypothesis should be abandoned if Samsung discontinues its development of silver-based batteries.",
+        "source": "general"
+      }
+    ],
+    "status": "active"
+  },
+  {
+    "id": "Technology_20260312081439",
+    "created_date": "2026-03-12T08:14:39Z",
+    "last_updated": "2026-03-12T08:14:39Z",
+    "theme": "Technology",
+    "hypothesis": "Investir dans SMIC (0981.HK) pourrait être intéressant en raison de la stratégie de la Chine pour promouvoir l'indépendance technologique en matière de semi-conducteurs.",
+    "confidence_score": 0.75,
+    "supporting_signals": [
+      {
+        "signal": "China's semiconductor strategy reflects a shift towards technological independence.",
+        "source": "Octogone 75.pdf"
+      },
+      {
+        "signal": "China is restricting access to foreign semiconductors to promote domestic solutions.",
+        "source": "Octogone 75.pdf"
+      }
+    ],
+    "counter_signals": [
+      {
+        "signal": "If international trade tensions ease and foreign semiconductor access is restored, the demand for domestic solutions may decrease.",
+        "source": "general"
+      },
+      {
+        "signal": "Technological and production challenges could hinder SMIC's ability to meet domestic demand.",
+        "source": "general"
+      },
+      {
+        "signal": "This hypothesis should be abandoned if China reverses its policy on semiconductor independence.",
+        "source": "general"
+      }
+    ],
+    "status": "active"
+  },
+  {
+    "id": "FinancialMarkets_20260312081439",
+    "created_date": "2026-03-12T08:14:39Z",
+    "last_updated": "2026-03-12T08:14:39Z",
+    "theme": "Financial Markets",
+    "hypothesis": "Investir dans Nasdaq, Inc. (NDAQ) pourrait être intéressant en raison de l'extension des heures de trading pour s'aligner sur la nature 24/7 des actifs numériques.",
+    "confidence_score": 0.7,
+    "supporting_signals": [
+      {
+        "signal": "Nasdaq's reform could increase market accessibility and liquidity.",
+        "source": "Octogone 75.pdf"
+      },
+      {
+        "signal": "The reform reflects the growing influence of cryptocurrencies on traditional markets.",
+        "source": "Octogone 75.pdf"
+      }
+    ],
+    "counter_signals": [
+      {
+        "signal": "If the extended hours do not lead to increased trading volumes, the expected financial benefits may not materialize.",
+        "source": "general"
+      },
+      {
+        "signal": "Technical and operational challenges in managing extended trading hours could impact Nasdaq's performance.",
+        "source": "general"
+      },
+      {
+        "signal": "This hypothesis should be abandoned if Nasdaq reverses its decision to extend trading hours.",
+        "source": "general"
+      }
+    ],
+    "status": "active"
+  },
+  {
+    "id": "Geopolitics_20260312081518",
+    "created_date": "2026-03-12T08:15:18Z",
+    "last_updated": "2026-03-12T08:15:18Z",
+    "theme": "Geopolitics",
+    "hypothesis": "Investir dans l'ETF iShares MSCI Japan (EWJ) pourrait être intéressant en raison de l'alliance industrielle stratégique entre Taïwan et le Japon, qui renforce leur position dans les microélectroniques.",
+    "confidence_score": 0.8,
+    "supporting_signals": [
+      {
+        "signal": "Strategic industrial realignment between Taiwan and Japan.",
+        "source": "Octogone 76.pdf"
+      },
+      {
+        "signal": "Asia consolidates hegemony over critical metals and industrial innovation.",
+        "source": "Octogone 76.pdf"
+      },
+      {
+        "signal": "Japan's deployment of advanced recycling technology in Akita.",
+        "source": "Octogone 76.pdf"
+      }
+    ],
+    "counter_signals": [
+      {
+        "signal": "Potential geopolitical tensions could disrupt industrial collaborations.",
+        "source": "general"
+      },
+      {
+        "signal": "Economic downturns in Asia could affect Japan's growth prospects.",
+        "source": "general"
+      },
+      {
+        "signal": "This hypothesis should be abandoned if the industrial alliance between Taiwan and Japan faces significant regulatory or political obstacles.",
+        "source": "general"
+      }
+    ],
+    "status": "active"
+  },
+  {
+    "id": "EnergyCommodities_20260312081518",
+    "created_date": "2026-03-12T08:15:18Z",
+    "last_updated": "2026-03-12T08:15:18Z",
+    "theme": "Energy & Commodities",
+    "hypothesis": "Investir dans First Majestic Silver Corp (AG) pourrait être intéressant en raison de la demande croissante d'argent pour les applications industrielles et technologiques, exacerbée par la distorsion des prix entre les marchés occidentaux et asiatiques.",
+    "confidence_score": 0.75,
+    "supporting_signals": [
+      {
+        "signal": "Silver's price distortion between Western and Asian markets.",
+        "source": "Octogone 76.pdf"
+      },
+      {
+        "signal": "Asia's control over critical resources and technological components.",
+        "source": "Octogone 76.pdf"
+      },
+      {
+        "signal": "Demand for recycled silver estimated between $150 and $200 billion.",
+        "source": "Octogone 76.pdf"
+      }
+    ],
+    "counter_signals": [
+      {
+        "signal": "Potential regulatory changes could impact silver market dynamics.",
+        "source": "general"
+      },
+      {
+        "signal": "Global economic slowdown could reduce industrial demand for silver.",
+        "source": "general"
+      },
+      {
+        "signal": "This hypothesis should be abandoned if the price distortion between paper and physical silver markets significantly narrows without a corresponding increase in physical silver prices.",
+        "source": "general"
+      }
+    ],
+    "status": "active"
+  },
+  {
+    "id": "IndustrialTransformation_20260312081518",
+    "created_date": "2026-03-12T08:15:18Z",
+    "last_updated": "2026-03-12T08:15:18Z",
+    "theme": "Industrial Transformation",
+    "hypothesis": "Investir dans Neuralink pourrait être intéressant en raison de la production de masse d'interfaces cerveau-machine, ouvrant la voie à de nouvelles applications industrielles et médicales.",
+    "confidence_score": 0.7,
+    "supporting_signals": [
+      {
+        "signal": "Neuralink begins mass production of brain-machine interfaces.",
+        "source": "Octogone 76.pdf"
+      },
+      {
+        "signal": "Potential for new industries centered around neurotechnology.",
+        "source": "Octogone 76.pdf"
+      },
+      {
+        "signal": "Technological advancements are reshaping industries.",
+        "source": "Octogone 76.pdf"
+      }
+    ],
+    "counter_signals": [
+      {
+        "signal": "Regulatory hurdles could delay the adoption of brain-machine interfaces.",
+        "source": "general"
+      },
+      {
+        "signal": "Ethical concerns could limit market acceptance of neurotechnology.",
+        "source": "general"
+      },
+      {
+        "signal": "This hypothesis should be abandoned if Neuralink faces significant technological setbacks or fails to achieve regulatory approval for its products.",
+        "source": "general"
+      }
+    ],
+    "status": "active"
+  },
+  {
+    "id": "Geopolitics_20260312081542",
+    "created_date": "2026-03-12T08:15:42Z",
+    "last_updated": "2026-03-12T08:15:42Z",
+    "theme": "Geopolitics",
+    "hypothesis": "Investir dans l'ETF iShares MSCI Canada (EWC) pourrait être intéressant en raison de la diversification économique du Canada vers la Chine et le Qatar, réduisant sa dépendance aux États-Unis.",
+    "confidence_score": 0.7,
+    "supporting_signals": [
+      {
+        "signal": "Canada's pivot could strain U.S.-Canada relations.",
+        "source": "Octogone 77.pdf"
+      },
+      {
+        "signal": "China's influence in North America is growing through economic ties with Canada.",
+        "source": "Octogone 77.pdf"
+      },
+      {
+        "signal": "Canada's economic diversification could reduce dependency on the U.S.",
+        "source": "Octogone 77.pdf"
+      }
+    ],
+    "counter_signals": [
+      {
+        "signal": "If the U.S. imposes tariffs, it could negatively impact Canadian exports, reducing economic growth.",
+        "source": "Octogone 77.pdf"
+      },
+      {
+        "signal": "If China's economic growth slows, it could impact Canada's diversification strategy negatively.",
+        "source": "general"
+      },
+      {
+        "signal": "This hypothesis should be abandoned if Canada reverses its diversification strategy and increases dependency on the U.S.",
+        "source": "general"
+      }
+    ],
+    "status": "active"
+  },
+  {
+    "id": "Technology_20260312081542",
+    "created_date": "2026-03-12T08:15:42Z",
+    "last_updated": "2026-03-12T08:15:42Z",
+    "theme": "Technology",
+    "hypothesis": "Investir dans CATL (300750.SZ) pourrait être intéressant en raison du développement de la technologie des batteries sodium-ion, qui pourrait perturber les marchés actuels des batteries.",
+    "confidence_score": 0.75,
+    "supporting_signals": [
+      {
+        "signal": "Sodium-ion batteries could disrupt current battery markets.",
+        "source": "Octogone 77.pdf"
+      },
+      {
+        "signal": "Shift towards alternative materials in EV production to reduce geopolitical dependencies.",
+        "source": "Octogone 77.pdf"
+      },
+      {
+        "signal": "CATL is deploying sodium-ion battery technology.",
+        "source": "Octogone 77.pdf"
+      }
+    ],
+    "counter_signals": [
+      {
+        "signal": "If sodium-ion technology fails to meet performance expectations, it could hinder adoption.",
+        "source": "general"
+      },
+      {
+        "signal": "If lithium prices drop significantly, it could reduce the competitive advantage of sodium-ion batteries.",
+        "source": "general"
+      },
+      {
+        "signal": "This hypothesis should be abandoned if CATL discontinues its sodium-ion battery projects.",
+        "source": "general"
+      }
+    ],
+    "status": "active"
+  },
+  {
+    "id": "FinancialMarkets_20260312081542",
+    "created_date": "2026-03-12T08:15:42Z",
+    "last_updated": "2026-03-12T08:15:42Z",
+    "theme": "Financial Markets",
+    "hypothesis": "Investir dans Ripple (XRP) pourrait être intéressant en raison de son rôle majeur dans la finance numérique et son parrainage à Davos 2026, soulignant l'importance croissante des transactions directes.",
+    "confidence_score": 0.8,
+    "supporting_signals": [
+      {
+        "signal": "Ripple is a major sponsor at Davos, highlighting digital finance.",
+        "source": "Octogone 77.pdf"
+      },
+      {
+        "signal": "Davos 2026 emphasizes digital finance and direct transactions.",
+        "source": "Octogone 77.pdf"
+      },
+      {
+        "signal": "The Clarity Act seeks to clarify digital asset regulations in the U.S.",
+        "source": "Octogone 77.pdf"
+      }
+    ],
+    "counter_signals": [
+      {
+        "signal": "If regulatory clarity does not materialize, it could hinder Ripple's growth potential.",
+        "source": "general"
+      },
+      {
+        "signal": "If competing technologies gain traction, it could reduce Ripple's market share.",
+        "source": "general"
+      },
+      {
+        "signal": "This hypothesis should be abandoned if Ripple loses its sponsorship or visibility at major economic forums.",
+        "source": "general"
+      }
+    ],
+    "status": "active"
+  },
+  {
+    "id": "Geopolitics_20260312081619",
+    "created_date": "2026-03-12T08:16:19Z",
+    "last_updated": "2026-03-12T08:16:19Z",
+    "theme": "Geopolitics",
+    "hypothesis": "Investir dans REMX (VanEck Rare Earth ETF) pourrait être intéressant en raison de la montée des tensions sur les chaînes d'approvisionnement en terres rares entre la Chine et l'Occident.",
+    "confidence_score": 0.8,
+    "supporting_signals": [
+      {
+        "signal": "The U.S. launched 'Project Vault' with a $12 billion budget to secure rare earth minerals.",
+        "source": "Octogone 78.pdf"
+      },
+      {
+        "signal": "China imposed export restrictions on strategic metals since 2025.",
+        "source": "Octogone 78.pdf"
+      },
+      {
+        "signal": "The U.S. Treasury is investing in USA Rare Earth.",
+        "source": "Octogone 78.pdf"
+      }
+    ],
+    "counter_signals": [
+      {
+        "signal": "China could relax export restrictions, reducing supply constraints.",
+        "source": "general"
+      },
+      {
+        "signal": "Technological advancements could reduce the dependency on rare earth elements.",
+        "source": "general"
+      },
+      {
+        "signal": "This hypothesis should be abandoned if the U.S. decides to cancel or significantly reduce 'Project Vault'.",
+        "source": "general"
+      }
+    ],
+    "status": "active"
+  },
+  {
+    "id": "Technology_20260312081619",
+    "created_date": "2026-03-12T08:16:19Z",
+    "last_updated": "2026-03-12T08:16:19Z",
+    "theme": "Technology",
+    "hypothesis": "Investir dans Tesla (TSLA) pourrait être intéressant en raison de l'industrialisation de la technologie d'électrode sèche, qui réduit la consommation d'énergie et augmente l'efficacité des batteries.",
+    "confidence_score": 0.85,
+    "supporting_signals": [
+      {
+        "signal": "Tesla industrialized dry electrode technology, reducing energy consumption.",
+        "source": "Octogone 78.pdf"
+      },
+      {
+        "signal": "Tesla's technology could lead to a competitive advantage in the electric vehicle market.",
+        "source": "Octogone 78.pdf"
+      },
+      {
+        "signal": "Global push towards electric vehicles is intensifying.",
+        "source": "general"
+      }
+    ],
+    "counter_signals": [
+      {
+        "signal": "Potential regulatory changes could impact Tesla's market position.",
+        "source": "general"
+      },
+      {
+        "signal": "Competitors may develop similar or superior technologies, reducing Tesla's advantage.",
+        "source": "general"
+      },
+      {
+        "signal": "This hypothesis should be abandoned if Tesla's dry electrode technology fails to scale commercially.",
+        "source": "general"
+      }
+    ],
+    "status": "active"
+  },
+  {
+    "id": "EnergyCommodities_20260312081619",
+    "created_date": "2026-03-12T08:16:19Z",
+    "last_updated": "2026-03-12T08:16:19Z",
+    "theme": "Energy & Commodities",
+    "hypothesis": "Investir dans l'ETF iShares U.S. Oil & Gas Exploration & Production (IEO) pourrait être intéressant en raison du réajustement des importations pétrolières indiennes vers les États-Unis et le Venezuela, renforçant la position américaine sur les marchés énergétiques.",
+    "confidence_score": 0.78,
+    "supporting_signals": [
+      {
+        "signal": "India shifts oil imports from Russia to the USA and Venezuela.",
+        "source": "Octogone 78.pdf"
+      },
+      {
+        "signal": "The USA-India agreement includes $500 billion in goods, including hydrocarbons.",
+        "source": "Octogone 78.pdf"
+      },
+      {
+        "signal": "The USA strengthens its position in global energy markets.",
+        "source": "Octogone 78.pdf"
+      }
+    ],
+    "counter_signals": [
+      {
+        "signal": "Potential global economic slowdown could reduce oil demand.",
+        "source": "general"
+      },
+      {
+        "signal": "OPEC's production decisions could impact U.S. market share.",
+        "source": "general"
+      },
+      {
+        "signal": "This hypothesis should be abandoned if India resumes oil imports from Russia.",
+        "source": "general"
+      }
+    ],
+    "status": "active"
+  },
+  {
+    "id": "Geopolitics_20260312081701",
+    "created_date": "2026-03-12T08:17:01Z",
+    "last_updated": "2026-03-12T08:17:01Z",
+    "theme": "Geopolitics",
+    "hypothesis": "Investir dans l'ETF iShares MSCI Europe Financials (EUFN) pourrait être intéressant en raison de la nécessité croissante pour l'Europe de renforcer ses capacités de défense autonome face à la dépriorisation des préoccupations sécuritaires européennes par les États-Unis.",
+    "confidence_score": 0.75,
+    "supporting_signals": [
+      {
+        "signal": "Europe may need to increase its self-defense capabilities.",
+        "source": "Octogone 73.pdf"
+      },
+      {
+        "signal": "Growing tensions in Eastern Europe regarding security measures.",
+        "source": "Octogone 74.pdf"
+      },
+      {
+        "signal": "Potential shift in NATO's defensive posture to include preventive actions.",
+        "source": "Octogone 74.pdf"
+      }
+    ],
+    "counter_signals": [
+      {
+        "signal": "A sudden geopolitical realignment could reduce the urgency for European defense investments, impacting financial sectors.",
+        "source": "general"
+      },
+      {
+        "signal": "Economic divisions within Europe could weaken collective defense efforts, impacting financial support.",
+        "source": "Octogone 73.pdf"
+      },
+      {
+        "signal": "This hypothesis should be abandoned if the U.S. reaffirms its commitment to European security concerns.",
+        "source": "general"
+      }
+    ],
+    "status": "active"
+  },
+  {
+    "id": "Economics_20260312081701",
+    "created_date": "2026-03-12T08:17:01Z",
+    "last_updated": "2026-03-12T08:17:01Z",
+    "theme": "Economics",
+    "hypothesis": "Investir dans l'ETF iShares MSCI India (INDA) pourrait être intéressant en raison de l'essor de l'Inde en tant que hub mondial de l'IA, stimulant la croissance économique et le leadership technologique.",
+    "confidence_score": 0.8,
+    "supporting_signals": [
+      {
+        "signal": "India's rise as a global AI hub.",
+        "source": "Octogone 72.pdf"
+      },
+      {
+        "signal": "India's focus on AI could drive significant economic growth.",
+        "source": "Octogone 72.pdf"
+      },
+      {
+        "signal": "USA and India signed a commercial agreement reducing tariffs.",
+        "source": "Octogone 78.pdf"
+      }
+    ],
+    "counter_signals": [
+      {
+        "signal": "Potential geopolitical tensions with neighboring countries could impact economic growth.",
+        "source": "general"
+      },
+      {
+        "signal": "Global economic downturns could affect India's economic performance despite technological advancements.",
+        "source": "general"
+      },
+      {
+        "signal": "This hypothesis should be abandoned if India fails to maintain its technological leadership in AI.",
+        "source": "general"
+      }
+    ],
+    "status": "active"
+  },
+  {
+    "id": "Technology_20260312081701",
+    "created_date": "2026-03-12T08:17:01Z",
+    "last_updated": "2026-03-12T08:17:01Z",
+    "theme": "Technology",
+    "hypothesis": "Investir dans l'ETF Global X Robotics & Artificial Intelligence (BOTZ) pourrait être intéressant en raison de l'émergence de nouvelles architectures d'IA visant l'Intelligence Générale, qui pourrait transformer les marchés technologiques.",
+    "confidence_score": 0.78,
+    "supporting_signals": [
+      {
+        "signal": "Emergence of new AI architectures aiming for General AI.",
+        "source": "Octogone 73.pdf"
+      },
+      {
+        "signal": "AWS challenges Nvidia's dominance in AI chip market.",
+        "source": "Octogone 74.pdf"
+      },
+      {
+        "signal": "AI transforming business management practices.",
+        "source": "Octogone 77.pdf"
+      }
+    ],
+    "counter_signals": [
+      {
+        "signal": "Regulatory challenges could slow down the adoption of General AI technologies.",
+        "source": "general"
+      },
+      {
+        "signal": "Economic downturns could reduce investment in high-risk technology sectors.",
+        "source": "general"
+      },
+      {
+        "signal": "This hypothesis should be abandoned if major tech companies shift focus away from General AI.",
+        "source": "general"
+      }
+    ],
+    "status": "active"
+  },
+  {
+    "id": "EnergyCommodities_20260312081701",
+    "created_date": "2026-03-12T08:17:01Z",
+    "last_updated": "2026-03-12T08:17:01Z",
+    "theme": "Energy & Commodities",
+    "hypothesis": "Investir dans l'ETF Global X Lithium & Battery Tech (LIT) pourrait être intéressant en raison de l'innovation continue dans la technologie des batteries, notamment les batteries à base de sodium-ion et d'électrodes sèches.",
+    "confidence_score": 0.8,
+    "supporting_signals": [
+      {
+        "signal": "Sodium-ion batteries could disrupt current battery markets.",
+        "source": "Octogone 77.pdf"
+      },
+      {
+        "signal": "Tesla's dry electrode technology could redefine battery production standards.",
+        "source": "Octogone 78.pdf"
+      },
+      {
+        "signal": "Samsung's battery innovation could shift the balance in energy storage technology.",
+        "source": "Octogone 75.pdf"
+      }
+    ],
+    "counter_signals": [
+      {
+        "signal": "Regulatory challenges could hinder the adoption of new battery technologies.",
+        "source": "general"
+      },
+      {
+        "signal": "Economic downturns could reduce investment in high-cost battery technologies.",
+        "source": "general"
+      },
+      {
+        "signal": "This hypothesis should be abandoned if major technological breakthroughs in battery technology do not materialize.",
+        "source": "general"
+      }
+    ],
+    "status": "active"
+  },
+  {
+    "id": "Geopolitics_20260312085316",
+    "created_date": "2026-03-12T08:53:16Z",
+    "last_updated": "2026-03-12T08:53:16Z",
+    "theme": "Geopolitics",
+    "hypothesis": "Investir dans l'ETF SPDR S&P Aerospace & Defense (XAR) pourrait être intéressant en raison de l'augmentation des tensions militaires entre la Chine et le Japon, ce qui pourrait stimuler les dépenses en défense.",
+    "confidence_score": 0.75,
+    "supporting_signals": [
+      {
+        "signal": "Increased military and economic tensions between China and Japan.",
+        "source": "Octogone 73.pdf"
+      },
+      {
+        "signal": "Potential shift in NATO's defensive posture to include preventive actions.",
+        "source": "Octogone 74.pdf"
+      },
+      {
+        "signal": "The U.S. is deprioritizing European security concerns in favor of Asia.",
+        "source": "Octogone 73.pdf"
+      }
+    ],
+    "counter_signals": [
+      {
+        "signal": "A sudden diplomatic resolution could reduce the need for increased defense spending.",
+        "source": "general"
+      },
+      {
+        "signal": "Budget constraints in Japan or the U.S. could limit defense spending increases.",
+        "source": "general"
+      },
+      {
+        "signal": "This hypothesis should be abandoned if China and Japan announce a formal de-escalation agreement.",
+        "source": "general"
+      }
+    ],
+    "status": "active"
+  },
+  {
+    "id": "Technology_20260312085316",
+    "created_date": "2026-03-12T08:53:16Z",
+    "last_updated": "2026-03-12T08:53:16Z",
+    "theme": "Technology",
+    "hypothesis": "Investir dans Ehang (EH) pourrait être intéressant en raison de l'autorisation de déploiement commercial de taxis volants autonomes en Chine, ce qui pourrait révolutionner la mobilité urbaine.",
+    "confidence_score": 0.8,
+    "supporting_signals": [
+      {
+        "signal": "China authorized commercial deployment of autonomous flying taxis.",
+        "source": "Octogone 74.pdf"
+      },
+      {
+        "signal": "The Civil Aviation Administration of China issued operation certificates.",
+        "source": "Octogone 74.pdf"
+      },
+      {
+        "signal": "China's leadership in urban mobility technology could influence global standards.",
+        "source": "Octogone 74.pdf"
+      }
+    ],
+    "counter_signals": [
+      {
+        "signal": "Potential regulatory changes could delay or halt the deployment of flying taxis.",
+        "source": "general"
+      },
+      {
+        "signal": "Technical challenges or safety concerns could impact adoption rates.",
+        "source": "general"
+      },
+      {
+        "signal": "This hypothesis should be abandoned if China revokes or delays the operation certificates for flying taxis.",
+        "source": "general"
+      }
+    ],
+    "status": "active"
+  },
+  {
+    "id": "Economics_20260312085316",
+    "created_date": "2026-03-12T08:53:16Z",
+    "last_updated": "2026-03-12T08:53:16Z",
+    "theme": "Economics",
+    "hypothesis": "Investir dans l'ETF iShares MSCI Emerging Markets (EEM) pourrait être intéressant en raison de l'augmentation de l'influence économique de l'Asie par le contrôle des ressources critiques.",
+    "confidence_score": 0.78,
+    "supporting_signals": [
+      {
+        "signal": "Asia consolidates hegemony over critical metals and industrial innovation.",
+        "source": "Octogone 76.pdf"
+      },
+      {
+        "signal": "Asia's control over critical resources and technological components.",
+        "source": "Octogone 76.pdf"
+      },
+      {
+        "signal": "BRICS nations accumulating tangible assets over the US dollar.",
+        "source": "Octogone 76.pdf"
+      }
+    ],
+    "counter_signals": [
+      {
+        "signal": "A global economic slowdown could negatively impact emerging markets.",
+        "source": "general"
+      },
+      {
+        "signal": "Political instability in key Asian countries could deter investment.",
+        "source": "general"
+      },
+      {
+        "signal": "This hypothesis should be abandoned if Asia loses control over critical resources due to geopolitical conflicts.",
+        "source": "general"
+      }
+    ],
+    "status": "active"
+  },
+  {
+    "id": "Technology_20260312085316",
+    "created_date": "2026-03-12T08:53:16Z",
+    "last_updated": "2026-03-12T08:53:16Z",
+    "theme": "Technology",
+    "hypothesis": "Investir dans l'ETF Global X Cybersecurity (BUG) pourrait être intéressant en raison des vulnérabilités croissantes en cybersécurité en France et de la nécessité de renforcer les mesures de protection des données.",
+    "confidence_score": 0.77,
+    "supporting_signals": [
+      {
+        "signal": "France experienced a major cybersecurity breach affecting sensitive state data.",
+        "source": "Octogone 75.pdf"
+      },
+      {
+        "signal": "France's reliance on Palantir indicates challenges in achieving digital sovereignty.",
+        "source": "Octogone 75.pdf"
+      },
+      {
+        "signal": "The EU is asserting its regulatory power over global digital platforms.",
+        "source": "Octogone 75.pdf"
+      }
+    ],
+    "counter_signals": [
+      {
+        "signal": "A major technological breakthrough could render current cybersecurity solutions obsolete.",
+        "source": "general"
+      },
+      {
+        "signal": "Economic downturns could reduce cybersecurity budgets.",
+        "source": "general"
+      },
+      {
+        "signal": "This hypothesis should be abandoned if France successfully addresses its cybersecurity challenges without significant investment in new technologies.",
+        "source": "general"
+      }
+    ],
+    "status": "active"
+  },
+  {
+    "id": "Geopolitics_20260312111441",
+    "created_date": "2026-03-12T11:14:41Z",
+    "last_updated": "2026-03-12T11:14:41Z",
+    "theme": "Geopolitics",
+    "hypothesis": "Investir dans l'ETF iShares MSCI Frontier and Select EM ETF (FM) pourrait être intéressant en raison de l'instabilité géopolitique croissante en Afrique, notamment en République Démocratique du Congo, qui attire l'attention internationale sur ses ressources minérales.",
+    "confidence_score": 0.7,
+    "supporting_signals": [
+      {
+        "signal": "The instability in the DRC suggests ongoing regional challenges and international interest in resource control.",
+        "source": "Octogone 69.pdf"
+      },
+      {
+        "signal": "Resource wealth in the DRC continues to drive international economic interests and complicate peace efforts.",
+        "source": "Octogone 69.pdf"
+      }
+    ],
+    "counter_signals": [
+      {
+        "signal": "Potential for prolonged instability and conflict in the DRC could deter investment.",
+        "source": "general"
+      },
+      {
+        "signal": "International sanctions or interventions could disrupt economic activities in the region.",
+        "source": "general"
+      },
+      {
+        "signal": "This hypothesis should be abandoned if there is a significant de-escalation of conflicts in the DRC.",
+        "source": "general"
+      }
+    ],
+    "status": "active"
+  },
+  {
+    "id": "Economics_20260312111441",
+    "created_date": "2026-03-12T11:14:41Z",
+    "last_updated": "2026-03-12T11:14:41Z",
+    "theme": "Economics",
+    "hypothesis": "Investir dans l'ETF Amplify Transformational Data Sharing (BLOK) pourrait être intéressant en raison de l'adoption croissante des cryptomonnaies facilitée par PayPal et la SEC, ce qui pourrait stimuler l'innovation et l'usage des technologies blockchain.",
+    "confidence_score": 0.75,
+    "supporting_signals": [
+      {
+        "signal": "The cryptocurrency market is becoming more accessible, with PayPal and the SEC facilitating mass adoption.",
+        "source": "Octogone 69.pdf"
+      },
+      {
+        "signal": "Increased mainstream adoption of cryptocurrencies.",
+        "source": "Octogone 69.pdf"
+      }
+    ],
+    "counter_signals": [
+      {
+        "signal": "Regulatory changes could negatively impact the growth of the cryptocurrency market.",
+        "source": "general"
+      },
+      {
+        "signal": "Market volatility in cryptocurrencies could deter institutional investment.",
+        "source": "general"
+      },
+      {
+        "signal": "This hypothesis should be abandoned if there is a significant regulatory crackdown on cryptocurrencies.",
+        "source": "general"
+      }
+    ],
+    "status": "active"
+  },
+  {
+    "id": "Technology_20260312111441",
+    "created_date": "2026-03-12T11:14:41Z",
+    "last_updated": "2026-03-12T11:14:41Z",
+    "theme": "Technology",
+    "hypothesis": "Investir dans Oracle (ORCL) pourrait être intéressant en raison de son rôle central dans les investissements massifs en infrastructure d'IA avec OpenAI et NVIDIA, ce qui pourrait renforcer sa position sur le marché technologique.",
+    "confidence_score": 0.8,
+    "supporting_signals": [
+      {
+        "signal": "Oracle's central role in AI infrastructure could shift industry dynamics.",
+        "source": "Octogone 69.pdf"
+      },
+      {
+        "signal": "Oracle's significant stock increase signals strong market confidence.",
+        "source": "Octogone 69.pdf"
+      }
+    ],
+    "counter_signals": [
+      {
+        "signal": "Potential overvaluation in the tech sector could lead to market corrections.",
+        "source": "general"
+      },
+      {
+        "signal": "Technological advancements by competitors could reduce Oracle's market share.",
+        "source": "general"
+      },
+      {
+        "signal": "This hypothesis should be abandoned if Oracle loses a major AI infrastructure contract.",
+        "source": "general"
+      }
+    ],
+    "status": "active"
+  },
+  {
+    "id": "EnergyCommodities_20260312112116",
+    "created_date": "2026-03-12T11:21:16Z",
+    "last_updated": "2026-03-12T11:21:16Z",
+    "theme": "Energy & Commodities",
+    "hypothesis": "Investir dans l'ETF Global X Uranium (URA) pourrait être intéressant en raison de la coopération nucléaire entre l'Iran et la Russie qui pourrait stimuler la demande en uranium.",
+    "confidence_score": 0.65,
+    "supporting_signals": [
+      {
+        "signal": "Iran's nuclear cooperation with Russia strengthens its energy sector.",
+        "source": "Octogone_69.pdf"
+      },
+      {
+        "signal": "Iran's energy partnerships may mitigate the impact of Western sanctions.",
+        "source": "Octogone_69.pdf"
+      }
+    ],
+    "counter_signals": [
+      {
+        "signal": "If international sanctions on Iran are lifted, Iran might diversify its energy sources away from nuclear, reducing uranium demand.",
+        "source": "general"
+      },
+      {
+        "signal": "A breakthrough in alternative energy technologies could reduce reliance on nuclear energy.",
+        "source": "general"
+      },
+      {
+        "signal": "This hypothesis should be abandoned if Iran significantly scales back its nuclear program under international pressure.",
+        "source": "general"
+      }
+    ],
+    "status": "active"
+  },
+  {
+    "id": "Technology_20260312112116",
+    "created_date": "2026-03-12T11:21:16Z",
+    "last_updated": "2026-03-12T11:21:16Z",
+    "theme": "Technology",
+    "hypothesis": "Investir dans l'ETF VanEck Semiconductor (SMH) pourrait être intéressant en raison de la montée en puissance de l'autonomie technologique de la Chine et de l'importance stratégique des semi-conducteurs.",
+    "confidence_score": 0.75,
+    "supporting_signals": [
+      {
+        "signal": "China's move towards chip autonomy indicates a shift towards technological self-reliance.",
+        "source": "Octogone_72.pdf"
+      },
+      {
+        "signal": "Increased focus on reducing dependency on Asian and American tech giants.",
+        "source": "Octogone_71.pdf"
+      }
+    ],
+    "counter_signals": [
+      {
+        "signal": "If the US-China trade tensions de-escalate significantly, the urgency for China's chip autonomy may decrease.",
+        "source": "general"
+      },
+      {
+        "signal": "A global economic downturn could reduce overall demand for technology products, impacting semiconductor sales.",
+        "source": "general"
+      },
+      {
+        "signal": "This hypothesis should be abandoned if major technological breakthroughs reduce the reliance on traditional semiconductor technology.",
+        "source": "general"
+      }
+    ],
+    "status": "active"
+  },
+  {
+    "id": "Geopolitics_20260312112116",
+    "created_date": "2026-03-12T11:21:16Z",
+    "last_updated": "2026-03-12T11:21:16Z",
+    "theme": "Geopolitics",
+    "hypothesis": "Investir dans l'ETF iShares MSCI ACWI ex U.S. (ACWX) pourrait être intéressant en raison des tensions croissantes entre les États-Unis et l'Iran, qui pourraient redistribuer les flux d'investissements vers d'autres marchés émergents.",
+    "confidence_score": 0.7,
+    "supporting_signals": [
+      {
+        "signal": "Iran's resilience against economic sanctions.",
+        "source": "Octogone_69.pdf"
+      },
+      {
+        "signal": "Strengthening of Iran-Russia-China strategic alliances.",
+        "source": "Octogone_69.pdf"
+      }
+    ],
+    "counter_signals": [
+      {
+        "signal": "If diplomatic relations between the US and Iran improve significantly, the urgency for investment diversification may decrease.",
+        "source": "general"
+      },
+      {
+        "signal": "A global recession could reduce the attractiveness of emerging markets due to higher perceived risks.",
+        "source": "general"
+      },
+      {
+        "signal": "This hypothesis should be abandoned if the US lifts sanctions on Iran, leading to a potential influx of investments into the Iranian market.",
+        "source": "general"
+      }
+    ],
+    "status": "active"
+  },
+  {
+    "id": "Geopolitics_20260312112940",
+    "created_date": "2026-03-12T11:29:40Z",
+    "last_updated": "2026-03-12T11:29:40Z",
+    "theme": "Geopolitics",
+    "hypothesis": "Investir dans l'ETF iShares MSCI Emerging Markets (EEM) pourrait être intéressant en raison de la reconnaissance par la France de la Palestine, ce qui pourrait influencer les dynamiques diplomatiques au Moyen-Orient et attirer des flux d'investissements vers les marchés émergents de la région.",
+    "confidence_score": 0.7,
+    "supporting_signals": [
+      {
+        "signal": "France's recognition of Palestine may alter diplomatic dynamics in the Middle East.",
+        "source": "Octogone 69.pdf"
+      },
+      {
+        "signal": "Geopolitical shifts can lead to increased investment interest in emerging markets.",
+        "source": "Octogone 70.pdf"
+      }
+    ],
+    "counter_signals": [
+      {
+        "signal": "Potential geopolitical instability in the Middle East could deter investors.",
+        "source": "Octogone 71.pdf"
+      },
+      {
+        "signal": "Economic sanctions or conflicts in the region could impact market performance.",
+        "source": "Octogone 72.pdf"
+      },
+      {
+        "signal": "This hypothesis should be abandoned if France retracts its recognition of Palestine.",
+        "source": "general"
+      }
+    ],
+    "status": "active"
+  },
+  {
+    "id": "EnergyCommodities_20260312112940",
+    "created_date": "2026-03-12T11:29:40Z",
+    "last_updated": "2026-03-12T11:29:40Z",
+    "theme": "Energy & Commodities",
+    "hypothesis": "Investir dans l'ETF Invesco Solar (TAN) pourrait être intéressant en raison des tensions régionales croissantes autour des ressources en eau du Nil, ce qui pourrait stimuler l'intérêt pour les énergies renouvelables en Afrique.",
+    "confidence_score": 0.65,
+    "supporting_signals": [
+      {
+        "signal": "Ethiopia's GERD project could alter regional energy dynamics.",
+        "source": "Octogone 69.pdf"
+      },
+      {
+        "signal": "Increased regional tensions over Nile water resources.",
+        "source": "Octogone 70.pdf"
+      }
+    ],
+    "counter_signals": [
+      {
+        "signal": "Political instability in the region could impact renewable energy projects.",
+        "source": "Octogone 71.pdf"
+      },
+      {
+        "signal": "Changes in global energy prices could affect the attractiveness of solar investments.",
+        "source": "Octogone 72.pdf"
+      },
+      {
+        "signal": "This hypothesis should be abandoned if regional tensions over the Nile are resolved peacefully.",
+        "source": "general"
+      }
+    ],
+    "status": "active"
+  },
+  {
+    "id": "Technology_20260312112940",
+    "created_date": "2026-03-12T11:29:40Z",
+    "last_updated": "2026-03-12T11:29:40Z",
+    "theme": "Technology",
+    "hypothesis": "Investir dans l'ETF Global X Robotics & Artificial Intelligence (BOTZ) pourrait être intéressant en raison des investissements massifs dans l'infrastructure d'IA par OpenAI, Oracle et NVIDIA, ce qui pourrait stimuler le développement de l'IA et de la robotique.",
+    "confidence_score": 0.8,
+    "supporting_signals": [
+      {
+        "signal": "Massive investments in AI infrastructure indicate a rapid industrialization of AI.",
+        "source": "Octogone 69.pdf"
+      },
+      {
+        "signal": "The strategic partnerships suggest a potential vendor lock-in scenario.",
+        "source": "Octogone 70.pdf"
+      }
+    ],
+    "counter_signals": [
+      {
+        "signal": "Potential for a speculative bubble in AI valuations.",
+        "source": "Octogone 71.pdf"
+      },
+      {
+        "signal": "Regulatory challenges could impact the growth of AI and robotics sectors.",
+        "source": "Octogone 72.pdf"
+      },
+      {
+        "signal": "This hypothesis should be abandoned if there is a significant downturn in tech investments.",
+        "source": "general"
+      }
+    ],
+    "status": "active"
+  },
+  {
+    "id": "Economics_20260312113937",
+    "created_date": "2026-03-12T11:39:37Z",
+    "last_updated": "2026-03-12T11:39:37Z",
+    "theme": "Economics",
+    "hypothesis": "Investir dans l'ETF Global X Lithium & Battery Tech (LIT) pourrait être intéressant en raison des nouveaux développements dans l'extraction de lithium qui réduisent l'impact environnemental et les coûts de production.",
+    "confidence_score": 0.7,
+    "supporting_signals": [
+      {
+        "signal": "New lithium extraction methods could reduce environmental impact and production costs.",
+        "source": "Octogone 70.pdf"
+      },
+      {
+        "signal": "Increased demand for electric vehicles and renewable energy storage.",
+        "source": "Octogone 76.pdf"
+      },
+      {
+        "signal": "Geopolitical tensions affecting traditional energy markets.",
+        "source": "Octogone 78.pdf"
+      }
+    ],
+    "counter_signals": [
+      {
+        "signal": "Potential regulatory changes could impact lithium mining operations.",
+        "source": "general"
+      },
+      {
+        "signal": "Technological advancements in alternative battery technologies could reduce lithium demand.",
+        "source": "general"
+      },
+      {
+        "signal": "This hypothesis should be abandoned if major lithium producers report significant financial losses despite new extraction methods.",
+        "source": "general"
+      }
+    ],
+    "status": "active"
+  },
+  {
+    "id": "Technology_20260312113937",
+    "created_date": "2026-03-12T11:39:37Z",
+    "last_updated": "2026-03-12T11:39:37Z",
+    "theme": "Technology",
+    "hypothesis": "Investir dans l'ETF ARK Autonomous Technology & Robotics (ARKQ) pourrait être intéressant en raison des avancées dans les technologies autonomes et de la mobilité urbaine en Chine.",
+    "confidence_score": 0.75,
+    "supporting_signals": [
+      {
+        "signal": "China's leadership in autonomous vehicle technology.",
+        "source": "Octogone 74.pdf"
+      },
+      {
+        "signal": "Urban mobility technology advancements in China.",
+        "source": "Octogone 75.pdf"
+      },
+      {
+        "signal": "Strategic partnerships in AI and robotics are forming.",
+        "source": "Octogone 69.pdf"
+      }
+    ],
+    "counter_signals": [
+      {
+        "signal": "Regulatory hurdles in international markets could slow adoption of autonomous technologies.",
+        "source": "general"
+      },
+      {
+        "signal": "Economic downturns could reduce consumer spending on new technologies.",
+        "source": "general"
+      },
+      {
+        "signal": "This hypothesis should be abandoned if major autonomous technology companies report significant financial setbacks.",
+        "source": "general"
+      }
+    ],
+    "status": "active"
+  },
+  {
+    "id": "EnergyCommodities_20260312113937",
+    "created_date": "2026-03-12T11:39:37Z",
+    "last_updated": "2026-03-12T11:39:37Z",
+    "theme": "Energy & Commodities",
+    "hypothesis": "Investir dans l'ETF Global X Uranium (URA) pourrait être intéressant en raison de la coopération nucléaire entre l'Iran et la Russie, qui pourrait influencer la dynamique énergétique régionale.",
+    "confidence_score": 0.7,
+    "supporting_signals": [
+      {
+        "signal": "Iran and Russia's nuclear cooperation agreement.",
+        "source": "Octogone 69.pdf"
+      },
+      {
+        "signal": "Nuclear energy is a focal point for energy sovereignty.",
+        "source": "Octogone 75.pdf"
+      },
+      {
+        "signal": "Geopolitical tensions affecting traditional energy markets.",
+        "source": "Octogone 78.pdf"
+      }
+    ],
+    "counter_signals": [
+      {
+        "signal": "Potential regulatory changes could impact nuclear energy projects.",
+        "source": "general"
+      },
+      {
+        "signal": "Public opposition to nuclear energy could affect project approvals.",
+        "source": "general"
+      },
+      {
+        "signal": "This hypothesis should be abandoned if major nuclear projects are halted or delayed due to geopolitical tensions.",
+        "source": "general"
+      }
+    ],
+    "status": "active"
+  },
+  {
+    "id": "Geopolitics_20260312115938",
+    "created_date": "2026-03-12T11:59:38Z",
+    "last_updated": "2026-03-12T11:59:38Z",
+    "theme": "Geopolitics",
+    "hypothesis": "Investir dans l'ETF iShares MSCI India (INDA) pourrait être intéressant en raison de l'émergence de l'Inde en tant que hub mondial de l'IA, soutenue par un investissement de 15 milliards de dollars de Google.",
+    "confidence_score": 0.75,
+    "supporting_signals": [
+      {
+        "signal": "India's rise as a global AI hub.",
+        "source": "Octogone 72.pdf"
+      },
+      {
+        "signal": "Google's $15 billion investment in India's AI sector.",
+        "source": "Octogone 72.pdf"
+      },
+      {
+        "signal": "Increased geopolitical tensions in technology between China and the US.",
+        "source": "Octogone 72.pdf"
+      }
+    ],
+    "counter_signals": [
+      {
+        "signal": "Potential regulatory hurdles in India's tech sector could slow growth.",
+        "source": "general"
+      },
+      {
+        "signal": "Global economic downturn could reduce foreign investments.",
+        "source": "general"
+      },
+      {
+        "signal": "This hypothesis should be abandoned if Google withdraws its investment or significantly reduces its commitment.",
+        "source": "general"
+      }
+    ],
+    "status": "active"
+  },
+  {
+    "id": "MilitaryDefense_20260312115938",
+    "created_date": "2026-03-12T11:59:38Z",
+    "last_updated": "2026-03-12T11:59:38Z",
+    "theme": "Military & Defense",
+    "hypothesis": "Investir dans l'ETF iShares U.S. Aerospace & Defense (ITA) pourrait être intéressant en raison de l'escalade militaire des États-Unis dans les Caraïbes, visant à influencer le contrôle des réserves pétrolières vénézuéliennes.",
+    "confidence_score": 0.8,
+    "supporting_signals": [
+      {
+        "signal": "US Navy's largest Caribbean deployment since 1962.",
+        "source": "Octogone 72.pdf"
+      },
+      {
+        "signal": "Operation targets Venezuelan networks and energy routes.",
+        "source": "Octogone 72.pdf"
+      },
+      {
+        "signal": "Russia supplies Venezuela with advanced air defense systems.",
+        "source": "Octogone 72.pdf"
+      }
+    ],
+    "counter_signals": [
+      {
+        "signal": "Diplomatic resolutions could reduce military tensions and spending.",
+        "source": "general"
+      },
+      {
+        "signal": "Budgetary constraints in the US could limit defense spending increases.",
+        "source": "general"
+      },
+      {
+        "signal": "This hypothesis should be abandoned if the US significantly reduces its military presence in the Caribbean.",
+        "source": "general"
+      }
+    ],
+    "status": "active"
+  },
+  {
+    "id": "Technology_20260312115938",
+    "created_date": "2026-03-12T11:59:38Z",
+    "last_updated": "2026-03-12T11:59:38Z",
+    "theme": "Technology",
+    "hypothesis": "Investir dans l'ETF VanEck Vectors Semiconductor (SMH) pourrait être intéressant en raison de la poussée de la Chine pour l'autonomie technologique, ce qui pourrait stimuler la demande pour des semi-conducteurs produits localement.",
+    "confidence_score": 0.7,
+    "supporting_signals": [
+      {
+        "signal": "China bans foreign AI chips in state data centers.",
+        "source": "Octogone 72.pdf"
+      },
+      {
+        "signal": "China's move towards tech self-sufficiency.",
+        "source": "Octogone 72.pdf"
+      },
+      {
+        "signal": "Increased geopolitical tensions in technology between China and the US.",
+        "source": "Octogone 72.pdf"
+      }
+    ],
+    "counter_signals": [
+      {
+        "signal": "Potential technological setbacks in domestic semiconductor development.",
+        "source": "general"
+      },
+      {
+        "signal": "Global supply chain disruptions could impact semiconductor production.",
+        "source": "general"
+      },
+      {
+        "signal": "This hypothesis should be abandoned if China reverses its ban on foreign AI chips.",
+        "source": "general"
+      }
     ],
     "status": "active"
   }

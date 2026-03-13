@@ -1,0 +1,1039 @@
+{
+  "generated_at": "2026-03-12T12:22:21Z",
+  "stats": {
+    "total_evaluated": 57,
+    "confirmed": 1,
+    "partially_confirmed": 7,
+    "invalidated": 3,
+    "pending": 46,
+    "average_confidence_delta": 0.0088,
+    "best_performing_themes": [
+      "Military & Defense",
+      "Technology",
+      "Financial Markets",
+      "Energy & Commodities",
+      "Industrial Transformation"
+    ],
+    "worst_performing_themes": [
+      "Economics",
+      "Geopolitics",
+      "Industrial Transformation",
+      "Energy & Commodities",
+      "Financial Markets"
+    ]
+  },
+  "evaluations": [
+    {
+      "hypothesis_id": "Geopolitics_20260312080529",
+      "hypothesis_text": "Investir dans l'ETF iShares MSCI China A (CNYA) pourrait être intéressant en raison de la stratégie de la Chine visant à réduire sa dépendance technologique et à renforcer son autonomie en semi-conducteurs.",
+      "theme": "Geopolitics",
+      "created_date": "2026-03-12T08:05:29Z",
+      "evaluation_date": "2026-03-12",
+      "verdict": "pending",
+      "confidence_delta": 0.0,
+      "evidence_for": [],
+      "evidence_against": [],
+      "reasoning": "The subsequent reviews do not provide any direct evidence related to China's strategy to reduce technological dependence or strengthen autonomy in semiconductors, which is the core of the hypothesis. While there are mentions of China's geopolitical maneuvers and economic strategies, none specifically address the semiconductor industry or the ETF iShares MSCI China A (CNYA). Therefore, there is insufficient evidence to confirm or invalidate the hypothesis.",
+      "reviews_used": [
+        "Octogone 76.pdf",
+        "Octogone 77.pdf",
+        "Octogone 78.pdf"
+      ]
+    },
+    {
+      "hypothesis_id": "Economics_20260312080529",
+      "hypothesis_text": "Investir dans l'ETF Global X Lithium & Battery Tech (LIT) pourrait être intéressant en raison de la montée en puissance des batteries sodium-ion comme alternative aux batteries lithium-ion.",
+      "theme": "Economics",
+      "created_date": "2026-03-12T08:05:29Z",
+      "evaluation_date": "2026-03-12",
+      "verdict": "pending",
+      "confidence_delta": 0.0,
+      "evidence_for": [],
+      "evidence_against": [],
+      "reasoning": "The review provided does not contain any specific evidence related to the performance or prospects of the Global X Lithium & Battery Tech ETF (LIT) or the rise of sodium-ion batteries as an alternative to lithium-ion batteries. The key facts and signals focus on broader economic and geopolitical developments, none of which directly address the hypothesis. Therefore, there is insufficient evidence to confirm or invalidate the hypothesis.",
+      "reviews_used": [
+        "Octogone 78.pdf"
+      ]
+    },
+    {
+      "hypothesis_id": "Technology_20260312080529",
+      "hypothesis_text": "Investir dans l'ETF ARK Autonomous Technology & Robotics (ARKQ) pourrait être intéressant en raison de la croissance de la technologie des véhicules autonomes en Chine.",
+      "theme": "Technology",
+      "created_date": "2026-03-12T08:05:29Z",
+      "evaluation_date": "2026-03-12",
+      "verdict": "pending",
+      "confidence_delta": 0.0,
+      "evidence_for": [],
+      "evidence_against": [],
+      "reasoning": "The subsequent reviews provided do not contain any specific evidence related to the growth of autonomous vehicle technology in China or its impact on the ARK Autonomous Technology & Robotics ETF (ARKQ). While there are mentions of technological advancements and strategic moves in AI and other sectors, none directly address the hypothesis concerning autonomous vehicles in China. Therefore, the hypothesis remains pending due to a lack of relevant evidence.",
+      "reviews_used": [
+        "Octogone 75.pdf",
+        "Octogone 76.pdf",
+        "Octogone 77.pdf",
+        "Octogone 78.pdf"
+      ]
+    },
+    {
+      "hypothesis_id": "Economics_20260312080529",
+      "hypothesis_text": "Investir dans l'ETF iShares MSCI India (INDA) pourrait être intéressant en raison de la croissance économique stimulée par l'investissement de l'Inde dans l'IA.",
+      "theme": "Economics",
+      "created_date": "2026-03-12T08:05:29Z",
+      "evaluation_date": "2026-03-12",
+      "verdict": "pending",
+      "confidence_delta": 0.0,
+      "evidence_for": [],
+      "evidence_against": [],
+      "reasoning": "The subsequent reviews provided do not contain any specific information or evidence related to the hypothesis about investing in the iShares MSCI India ETF due to India's investment in AI. The reviews focus on various global economic and financial events, but none directly address India's economic growth or AI investments in a way that would confirm or invalidate the hypothesis.",
+      "reviews_used": [
+        "Octogone 73.pdf",
+        "Octogone 74.pdf",
+        "Octogone 75.pdf",
+        "Octogone 76.pdf",
+        "Octogone 77.pdf",
+        "Octogone 78.pdf"
+      ]
+    },
+    {
+      "hypothesis_id": "Technology_20260312081120",
+      "hypothesis_text": "Investir dans l'ETF Global X Cloud Computing (CLOU) pourrait être intéressant en raison des investissements massifs dans l'infrastructure IA par OpenAI, Oracle et NVIDIA, ce qui pourrait transformer le secteur du cloud computing.",
+      "theme": "Technology",
+      "created_date": "2026-03-12T08:11:20Z",
+      "evaluation_date": "2026-03-12",
+      "verdict": "partially_confirmed",
+      "confidence_delta": 0.2,
+      "evidence_for": [
+        "Oracle and OpenAI signed a $300 billion deal for AI infrastructure.",
+        "AWS launched Tranium 3 chip for AI model training.",
+        "NVIDIA is set to acquire Google for $210 billion."
+      ],
+      "evidence_against": [
+        "OpenAI's operational costs are unsustainable, leading to massive financial losses.",
+        "OpenAI's financial issues may affect its market position and technological advancements."
+      ],
+      "reasoning": "The hypothesis that investing in the Global X Cloud Computing ETF could be interesting due to massive investments in AI infrastructure by OpenAI, Oracle, and NVIDIA is partially confirmed. There is significant evidence of large investments in AI infrastructure, such as the Oracle and OpenAI deal and AWS's new chip, which supports the hypothesis. However, OpenAI's financial instability and losses present a counterpoint, suggesting potential risks in the sector. The evidence is mixed, with strong support from infrastructure investments but notable financial challenges for key players like OpenAI.",
+      "reviews_used": [
+        "Octogone 74.pdf",
+        "Octogone 76.pdf",
+        "Octogone 78.pdf",
+        "Octogone 77.pdf"
+      ]
+    },
+    {
+      "hypothesis_id": "EnergyCommodities_20260312081120",
+      "hypothesis_text": "Investir dans l'ETF Global X Uranium (URA) pourrait être intéressant en raison de l'accord entre l'Iran et la Russie pour des installations nucléaires civiles, ce qui pourrait stimuler la demande en uranium.",
+      "theme": "Energy & Commodities",
+      "created_date": "2026-03-12T08:11:20Z",
+      "evaluation_date": "2026-03-12",
+      "verdict": "pending",
+      "confidence_delta": 0.0,
+      "evidence_for": [],
+      "evidence_against": [],
+      "reasoning": "The subsequent reviews do not provide any specific evidence related to the hypothesis about the Global X Uranium ETF (URA) and the potential impact of an Iran-Russia agreement on nuclear facilities. The reviews focus on other commodities and geopolitical issues, such as oil, silver, and nuclear fusion, but do not mention uranium or any agreements between Iran and Russia that could affect uranium demand. Therefore, there is insufficient evidence to confirm or invalidate the hypothesis.",
+      "reviews_used": [
+        "Octogone 70.pdf",
+        "Octogone 71.pdf",
+        "Octogone 72.pdf",
+        "Octogone 73.pdf",
+        "Octogone 74.pdf",
+        "Octogone 75.pdf",
+        "Octogone 76.pdf",
+        "Octogone 77.pdf",
+        "Octogone 78.pdf"
+      ]
+    },
+    {
+      "hypothesis_id": "Economics_20260312081120",
+      "hypothesis_text": "Investir dans l'ETF VanEck Vectors Rare Earth/Strategic Metals (REMX) pourrait être intéressant en raison de l'exploitation continue des ressources minérales en RDC, qui attire des intérêts économiques internationaux.",
+      "theme": "Economics",
+      "created_date": "2026-03-12T08:11:20Z",
+      "evaluation_date": "2026-03-12",
+      "verdict": "pending",
+      "confidence_delta": 0.0,
+      "evidence_for": [],
+      "evidence_against": [],
+      "reasoning": "The subsequent reviews provided do not contain any specific evidence related to the hypothesis about investing in the VanEck Vectors Rare Earth/Strategic Metals ETF (REMX) due to mineral resource exploitation in the Democratic Republic of Congo (DRC). None of the reviews mention the ETF, the DRC's mineral exploitation, or related international economic interests. Therefore, there is insufficient evidence to confirm or invalidate the hypothesis.",
+      "reviews_used": [
+        "Octogone 70.pdf",
+        "Octogone 71.pdf",
+        "Octogone 72.pdf",
+        "Octogone 73.pdf",
+        "Octogone 74.pdf",
+        "Octogone 75.pdf",
+        "Octogone 76.pdf",
+        "Octogone 77.pdf",
+        "Octogone 78.pdf"
+      ]
+    },
+    {
+      "hypothesis_id": "Geopolitics_20260312081139",
+      "hypothesis_text": "Investir dans l'ETF iShares MSCI Israel (EIS) pourrait être intéressant en raison de la pression internationale pour la désescalade du conflit à Gaza, ce qui pourrait stabiliser l'économie israélienne.",
+      "theme": "Geopolitics",
+      "created_date": "2026-03-12T08:11:39Z",
+      "evaluation_date": "2026-03-12",
+      "verdict": "invalidated",
+      "confidence_delta": -0.3,
+      "evidence_for": [],
+      "evidence_against": [
+        "Increasing isolation of Israel from Western allies.",
+        "Netanyahu's policies are causing a rift between Israel and its Western allies."
+      ],
+      "reasoning": "The hypothesis suggested that international pressure for de-escalation in Gaza would stabilize the Israeli economy, making investment in the iShares MSCI Israel ETF attractive. However, the reviews indicate increasing isolation of Israel from Western allies and policies by Netanyahu that are causing a rift with these allies. This contradicts the hypothesis that international pressure would lead to stabilization, as the geopolitical situation appears to be worsening rather than improving. No evidence was found to support the hypothesis, leading to its invalidation.",
+      "reviews_used": [
+        "Octogone 71.pdf"
+      ]
+    },
+    {
+      "hypothesis_id": "Economics_20260312081139",
+      "hypothesis_text": "Investir dans l'ETF SPDR Gold Shares (GLD) pourrait être intéressant en raison de la perte de confiance dans le dollar américain et l'augmentation de la demande pour l'or comme valeur refuge.",
+      "theme": "Economics",
+      "created_date": "2026-03-12T08:11:39Z",
+      "evaluation_date": "2026-03-12",
+      "verdict": "invalidated",
+      "confidence_delta": -0.3,
+      "evidence_for": [],
+      "evidence_against": [
+        "Gold prices are declining as a reserve asset.",
+        "Market instability reflected in gold price decline and insider trading patterns."
+      ],
+      "reasoning": "The hypothesis suggested that investing in the SPDR Gold Shares (GLD) would be beneficial due to a loss of confidence in the US dollar and increased demand for gold as a safe haven. However, the reviews indicate a decline in gold prices and market instability, which contradicts the expectation of increased demand for gold. These factors suggest that the conditions predicted by the hypothesis have not materialized, leading to its invalidation.",
+      "reviews_used": [
+        "Octogone 71.pdf"
+      ]
+    },
+    {
+      "hypothesis_id": "IndustrialTransformation_20260312081139",
+      "hypothesis_text": "Investir dans l'ETF Global X Lithium & Battery Tech (LIT) pourrait être intéressant en raison des innovations américaines dans l'extraction du lithium, promettant des méthodes plus propres et moins coûteuses.",
+      "theme": "Industrial Transformation",
+      "created_date": "2026-03-12T08:11:39Z",
+      "evaluation_date": "2026-03-12",
+      "verdict": "pending",
+      "confidence_delta": 0.0,
+      "evidence_for": [],
+      "evidence_against": [],
+      "reasoning": "The subsequent reviews provided do not contain any specific evidence related to innovations in American lithium extraction methods or their impact on the Global X Lithium & Battery Tech ETF (LIT). The reviews focus on various industrial transformations and technological advancements, but none directly address the hypothesis regarding lithium extraction innovations in the U.S. and their potential to make investments in LIT more attractive.",
+      "reviews_used": [
+        "Octogone 71.pdf",
+        "Octogone 72.pdf",
+        "Octogone 73.pdf",
+        "Octogone 74.pdf",
+        "Octogone 75.pdf",
+        "Octogone 76.pdf",
+        "Octogone 77.pdf",
+        "Octogone 78.pdf"
+      ]
+    },
+    {
+      "hypothesis_id": "Geopolitics_20260312081202",
+      "hypothesis_text": "Investir dans Chevron (CVX) pourrait être intéressant en raison de l'intérêt stratégique des États-Unis pour les réserves pétrolières du Venezuela, ce qui pourrait renforcer la position de Chevron en Amérique Latine.",
+      "theme": "Geopolitics",
+      "created_date": "2026-03-12T08:12:02Z",
+      "evaluation_date": "2026-03-12",
+      "verdict": "partially_confirmed",
+      "confidence_delta": 0.1,
+      "evidence_for": [
+        "The US transformed its financial sanctions against Venezuela into a maritime blockade.",
+        "US intervention in Venezuela reflects ongoing American geopolitical assertiveness."
+      ],
+      "evidence_against": [],
+      "reasoning": "The hypothesis suggests that US strategic interest in Venezuelan oil reserves could benefit Chevron's position in Latin America. The evidence shows increased US assertiveness towards Venezuela, including a maritime blockade and military considerations, which aligns with the hypothesis of strategic interest. However, there is no direct evidence linking these actions to a strengthened position for Chevron specifically. Thus, the hypothesis is partially confirmed due to the geopolitical moves aligning with the strategic interest but lacking direct causal evidence for Chevron's benefit.",
+      "reviews_used": [
+        "Octogone 75.pdf",
+        "Octogone 78.pdf"
+      ]
+    },
+    {
+      "hypothesis_id": "Technology_20260312081202",
+      "hypothesis_text": "Investir dans Diamfab pourrait être intéressant en raison de sa capacité à réduire la dépendance européenne aux géants technologiques asiatiques et américains grâce à ses semi-conducteurs en diamant synthétique.",
+      "theme": "Technology",
+      "created_date": "2026-03-12T08:12:02Z",
+      "evaluation_date": "2026-03-12",
+      "verdict": "pending",
+      "confidence_delta": 0.0,
+      "evidence_for": [],
+      "evidence_against": [],
+      "reasoning": "The subsequent reviews do not provide any specific evidence related to Diamfab or its synthetic diamond semiconductors. There is no mention of European dependence on Asian or American tech giants being reduced due to Diamfab's technology. Therefore, there is insufficient evidence to evaluate the hypothesis.",
+      "reviews_used": [
+        "Octogone 72.pdf",
+        "Octogone 73.pdf",
+        "Octogone 74.pdf",
+        "Octogone 75.pdf",
+        "Octogone 76.pdf",
+        "Octogone 77.pdf",
+        "Octogone 78.pdf"
+      ]
+    },
+    {
+      "hypothesis_id": "IndustrialTransformation_20260312081202",
+      "hypothesis_text": "Investir dans l'ETF iShares MSCI Germany (EWG) pourrait être intéressant en raison de la pression pour l'innovation et la réforme industrielle en Allemagne face à la crise des semi-conducteurs.",
+      "theme": "Industrial Transformation",
+      "created_date": "2026-03-12T08:12:02Z",
+      "evaluation_date": "2026-03-12",
+      "verdict": "pending",
+      "confidence_delta": 0.0,
+      "evidence_for": [],
+      "evidence_against": [],
+      "reasoning": "The subsequent reviews provided do not contain any specific evidence related to the hypothesis about investing in the iShares MSCI Germany ETF due to industrial innovation and reform in Germany in response to the semiconductor crisis. The reviews discuss various technological and industrial developments globally, but none directly address the situation in Germany or the performance of the ETF in question.",
+      "reviews_used": [
+        "Octogone 72.pdf",
+        "Octogone 73.pdf",
+        "Octogone 74.pdf",
+        "Octogone 75.pdf",
+        "Octogone 76.pdf",
+        "Octogone 77.pdf",
+        "Octogone 78.pdf"
+      ]
+    },
+    {
+      "hypothesis_id": "Geopolitics_20260312081235",
+      "hypothesis_text": "Investir dans Rosneft (ROSN.MM) pourrait être intéressant en raison du soutien militaire et stratégique de la Russie au Venezuela, renforçant leur partenariat énergétique.",
+      "theme": "Geopolitics",
+      "created_date": "2026-03-12T08:12:35Z",
+      "evaluation_date": "2026-03-12",
+      "verdict": "pending",
+      "confidence_delta": 0.0,
+      "evidence_for": [],
+      "evidence_against": [],
+      "reasoning": "The subsequent reviews provided do not contain any specific evidence related to the hypothesis about Rosneft and the strategic partnership between Russia and Venezuela. The reviews focus on various geopolitical developments, but none directly address the military or strategic support of Russia to Venezuela in a way that would impact Rosneft's investment potential. Therefore, there is insufficient evidence to confirm, partially confirm, or invalidate the hypothesis.",
+      "reviews_used": [
+        "Octogone 73.pdf",
+        "Octogone 74.pdf",
+        "Octogone 75.pdf",
+        "Octogone 76.pdf",
+        "Octogone 77.pdf",
+        "Octogone 78.pdf"
+      ]
+    },
+    {
+      "hypothesis_id": "Technology_20260312081235",
+      "hypothesis_text": "Investir dans l'ETF KraneShares CSI China Internet (KWEB) pourrait être intéressant en raison de la poussée de la Chine vers l'autonomie technologique avec l'interdiction des puces AI étrangères.",
+      "theme": "Technology",
+      "created_date": "2026-03-12T08:12:35Z",
+      "evaluation_date": "2026-03-12",
+      "verdict": "partially_confirmed",
+      "confidence_delta": 0.1,
+      "evidence_for": [
+        "China is restricting access to foreign semiconductors to promote domestic solutions.",
+        "China's semiconductor strategy suggests a move towards technological self-reliance."
+      ],
+      "evidence_against": [],
+      "reasoning": "The hypothesis suggests that investing in the KWEB ETF could be beneficial due to China's push for technological autonomy, particularly in response to restrictions on foreign AI chips. The reviews provide evidence that China is indeed moving towards technological self-reliance by restricting access to foreign semiconductors, which aligns with the hypothesis. However, there is no direct evidence linking this strategy to the performance or attractiveness of the KWEB ETF specifically. Thus, while the underlying premise of China's technological push is supported, the direct investment implication remains less substantiated.",
+      "reviews_used": [
+        "Octogone 75.pdf"
+      ]
+    },
+    {
+      "hypothesis_id": "Economics_20260312081235",
+      "hypothesis_text": "Investir dans Reliance Industries (RELIANCE.NS) pourrait être intéressant en raison de l'essor de l'Inde en tant que hub mondial de l'IA, soutenu par d'importants investissements de Google.",
+      "theme": "Economics",
+      "created_date": "2026-03-12T08:12:35Z",
+      "evaluation_date": "2026-03-12",
+      "verdict": "pending",
+      "confidence_delta": 0.0,
+      "evidence_for": [],
+      "evidence_against": [],
+      "reasoning": "The subsequent reviews provided do not contain any specific evidence related to Reliance Industries or Google's investments in India as a global hub for AI. The reviews focus on various global economic and technological developments but do not address the hypothesis directly. Therefore, there is insufficient evidence to confirm, partially confirm, or invalidate the hypothesis.",
+      "reviews_used": [
+        "Octogone 73.pdf",
+        "Octogone 74.pdf",
+        "Octogone 75.pdf",
+        "Octogone 76.pdf",
+        "Octogone 77.pdf",
+        "Octogone 78.pdf"
+      ]
+    },
+    {
+      "hypothesis_id": "Geopolitics_20260312081311",
+      "hypothesis_text": "Investir dans l'ETF iShares MSCI Japan (EWJ) pourrait être intéressant en raison de la montée des tensions militaires entre le Japon et la Chine, qui pourraient conduire à une augmentation des dépenses de défense au Japon.",
+      "theme": "Geopolitics",
+      "created_date": "2026-03-12T08:13:11Z",
+      "evaluation_date": "2026-03-12",
+      "verdict": "pending",
+      "confidence_delta": 0.0,
+      "evidence_for": [],
+      "evidence_against": [],
+      "reasoning": "The subsequent reviews provided do not contain any specific evidence related to the hypothesis about increased Japanese defense spending due to tensions with China. The reviews focus on various geopolitical issues, but none directly address Japan's military spending or its relationship with China in a way that confirms or invalidates the hypothesis.",
+      "reviews_used": [
+        "Octogone 74.pdf",
+        "Octogone 75.pdf",
+        "Octogone 76.pdf",
+        "Octogone 77.pdf",
+        "Octogone 78.pdf"
+      ]
+    },
+    {
+      "hypothesis_id": "Economics_20260312081311",
+      "hypothesis_text": "Investir dans l'ETF Global X MSCI SuperDividend EAFE (EFAS) pourrait être intéressant en raison des tensions économiques intra-européennes exacerbées par les différences de politique énergétique entre l'Allemagne et la France.",
+      "theme": "Economics",
+      "created_date": "2026-03-12T08:13:11Z",
+      "evaluation_date": "2026-03-12",
+      "verdict": "pending",
+      "confidence_delta": 0.0,
+      "evidence_for": [],
+      "evidence_against": [],
+      "reasoning": "The subsequent reviews do not provide any evidence directly related to the hypothesis about investing in the ETF Global X MSCI SuperDividend EAFE (EFAS) due to economic tensions between Germany and France over energy policy. The reviews focus on various global economic and technological developments but do not address intra-European economic tensions or their impact on the specific ETF mentioned in the hypothesis.",
+      "reviews_used": [
+        "Octogone 74.pdf",
+        "Octogone 75.pdf",
+        "Octogone 76.pdf",
+        "Octogone 77.pdf",
+        "Octogone 78.pdf"
+      ]
+    },
+    {
+      "hypothesis_id": "FinancialMarkets_20260312081311",
+      "hypothesis_text": "Investir dans Grayscale Bitcoin Trust (GBTC) pourrait être intéressant en raison de la volatilité actuelle du marché des cryptomonnaies, qui pourrait présenter des opportunités d'achat à bas prix.",
+      "theme": "Financial Markets",
+      "created_date": "2026-03-12T08:13:11Z",
+      "evaluation_date": "2026-03-12",
+      "verdict": "partially_confirmed",
+      "confidence_delta": 0.1,
+      "evidence_for": [
+        "Increased volatility in cryptocurrency markets.",
+        "Bitcoin fell over 32% due to the end of Japan's carry trade.",
+        "Bitcoin experienced a flash crash due to U.S. tariff announcements."
+      ],
+      "evidence_against": [
+        "Bitcoin stabilizes around $87,000, becoming a reserve asset."
+      ],
+      "reasoning": "The hypothesis suggests that investing in GBTC could be interesting due to market volatility, which might offer buying opportunities. The reviews provide evidence of increased volatility in the cryptocurrency markets, with significant drops in Bitcoin's value and flash crashes, supporting the hypothesis. However, Bitcoin's stabilization around $87,000 as a reserve asset suggests a reduction in volatility, which slightly contradicts the hypothesis. Overall, the evidence leans towards partial confirmation due to the presence of both supporting and slightly contradicting evidence.",
+      "reviews_used": [
+        "Octogone 74.pdf",
+        "Octogone 76.pdf",
+        "Octogone 77.pdf"
+      ]
+    },
+    {
+      "hypothesis_id": "Geopolitics_20260312081352",
+      "hypothesis_text": "Investir dans l'ETF iShares MSCI Europe Financials (EUFN) pourrait être intéressant en raison de la demande de l'Italie pour la propriété nationale de ses réserves d'or, ce qui pourrait influencer la stabilité financière et la politique monétaire de la zone euro.",
+      "theme": "Geopolitics",
+      "created_date": "2026-03-12T08:13:52Z",
+      "evaluation_date": "2026-03-12",
+      "verdict": "pending",
+      "confidence_delta": 0.0,
+      "evidence_for": [],
+      "evidence_against": [],
+      "reasoning": "The subsequent reviews provided do not contain any key facts or signals related to Italy's demand for national ownership of its gold reserves, nor do they address the financial stability or monetary policy of the Eurozone in a way that would directly confirm or contradict the hypothesis. Therefore, there is insufficient evidence to evaluate the hypothesis, leaving it pending.",
+      "reviews_used": [
+        "Octogone 75.pdf",
+        "Octogone 76.pdf",
+        "Octogone 77.pdf",
+        "Octogone 78.pdf"
+      ]
+    },
+    {
+      "hypothesis_id": "Technology_20260312081352",
+      "hypothesis_text": "Investir dans Ehang Holdings (EH) pourrait être intéressant en raison de la commercialisation pionnière par la Chine des taxis volants autonomes, ce qui pourrait positionner Ehang en tant que leader mondial dans la mobilité urbaine.",
+      "theme": "Technology",
+      "created_date": "2026-03-12T08:13:52Z",
+      "evaluation_date": "2026-03-12",
+      "verdict": "pending",
+      "confidence_delta": 0.0,
+      "evidence_for": [],
+      "evidence_against": [],
+      "reasoning": "The reviews provided do not contain any specific information regarding Ehang Holdings or the commercialization of autonomous flying taxis in China. Without relevant evidence, the hypothesis cannot be evaluated and remains pending.",
+      "reviews_used": [
+        "Octogone 75.pdf",
+        "Octogone 76.pdf",
+        "Octogone 77.pdf",
+        "Octogone 78.pdf"
+      ]
+    },
+    {
+      "hypothesis_id": "Economics_20260312081352",
+      "hypothesis_text": "Investir dans l'ETF Global X Robotics & Artificial Intelligence (BOTZ) pourrait être intéressant en raison de l'orientation d'AWS vers des solutions de puces AI plus efficaces, ce qui pourrait stimuler l'adoption de l'IA dans diverses industries.",
+      "theme": "Economics",
+      "created_date": "2026-03-12T08:13:52Z",
+      "evaluation_date": "2026-03-12",
+      "verdict": "pending",
+      "confidence_delta": 0.0,
+      "evidence_for": [],
+      "evidence_against": [],
+      "reasoning": "The subsequent reviews provided do not contain any evidence directly related to the hypothesis about investing in the Global X Robotics & Artificial Intelligence ETF (BOTZ) due to AWS's orientation towards more efficient AI chip solutions. None of the reviews mention AWS, AI chip solutions, or the BOTZ ETF, nor do they discuss trends in AI adoption across industries that could be linked to the hypothesis. Therefore, there is insufficient evidence to confirm or invalidate the hypothesis.",
+      "reviews_used": [
+        "Octogone 75.pdf",
+        "Octogone 76.pdf",
+        "Octogone 77.pdf",
+        "Octogone 78.pdf"
+      ]
+    },
+    {
+      "hypothesis_id": "EnergyCommodities_20260312081439",
+      "hypothesis_text": "Investir dans Wheaton Precious Metals Corp (WPM) pourrait être intéressant en raison de l'augmentation potentielle de la demande d'argent pour les batteries solides à base d'argent développées par Samsung.",
+      "theme": "Energy & Commodities",
+      "created_date": "2026-03-12T08:14:39Z",
+      "evaluation_date": "2026-03-12",
+      "verdict": "pending",
+      "confidence_delta": 0.0,
+      "evidence_for": [],
+      "evidence_against": [],
+      "reasoning": "The subsequent reviews do not provide any specific evidence related to the demand for silver in the context of solid-state batteries developed by Samsung, nor do they mention Wheaton Precious Metals Corp (WPM) or any related developments. The reviews focus on broader themes such as energy markets, geopolitical tensions over mineral resources, and advancements in nuclear technology, none of which directly confirm or contradict the hypothesis about WPM and silver demand for batteries.",
+      "reviews_used": [
+        "Octogone 76.pdf",
+        "Octogone 77.pdf",
+        "Octogone 78.pdf"
+      ]
+    },
+    {
+      "hypothesis_id": "Technology_20260312081439",
+      "hypothesis_text": "Investir dans SMIC (0981.HK) pourrait être intéressant en raison de la stratégie de la Chine pour promouvoir l'indépendance technologique en matière de semi-conducteurs.",
+      "theme": "Technology",
+      "created_date": "2026-03-12T08:14:39Z",
+      "evaluation_date": "2026-03-12",
+      "verdict": "pending",
+      "confidence_delta": 0.0,
+      "evidence_for": [],
+      "evidence_against": [],
+      "reasoning": "The subsequent reviews do not provide any specific evidence related to SMIC or China's strategy for promoting technological independence in semiconductors. The reviews focus on various technological advancements and strategic moves by other companies and countries, but none directly address the hypothesis concerning SMIC or China's semiconductor strategy. Therefore, there is insufficient evidence to confirm or invalidate the hypothesis.",
+      "reviews_used": [
+        "Octogone 76.pdf",
+        "Octogone 77.pdf",
+        "Octogone 78.pdf"
+      ]
+    },
+    {
+      "hypothesis_id": "FinancialMarkets_20260312081439",
+      "hypothesis_text": "Investir dans Nasdaq, Inc. (NDAQ) pourrait être intéressant en raison de l'extension des heures de trading pour s'aligner sur la nature 24/7 des actifs numériques.",
+      "theme": "Financial Markets",
+      "created_date": "2026-03-12T08:14:39Z",
+      "evaluation_date": "2026-03-12",
+      "verdict": "pending",
+      "confidence_delta": 0.0,
+      "evidence_for": [],
+      "evidence_against": [],
+      "reasoning": "The subsequent reviews do not provide any direct evidence regarding Nasdaq, Inc. extending trading hours to align with the 24/7 nature of digital assets. The reviews focus on broader financial market trends, digital finance, and regulatory changes but do not mention any specific actions or strategies by Nasdaq, Inc. related to the hypothesis. Therefore, there is insufficient evidence to confirm or invalidate the hypothesis.",
+      "reviews_used": [
+        "Octogone 76.pdf",
+        "Octogone 77.pdf",
+        "Octogone 78.pdf"
+      ]
+    },
+    {
+      "hypothesis_id": "Geopolitics_20260312081518",
+      "hypothesis_text": "Investir dans l'ETF iShares MSCI Japan (EWJ) pourrait être intéressant en raison de l'alliance industrielle stratégique entre Taïwan et le Japon, qui renforce leur position dans les microélectroniques.",
+      "theme": "Geopolitics",
+      "created_date": "2026-03-12T08:15:18Z",
+      "evaluation_date": "2026-03-12",
+      "verdict": "pending",
+      "confidence_delta": 0.0,
+      "evidence_for": [],
+      "evidence_against": [],
+      "reasoning": "The subsequent reviews provided do not contain any information relevant to the hypothesis about the strategic industrial alliance between Taiwan and Japan in the microelectronics sector. The reviews focus on geopolitical dynamics involving North America, China, and other regions, but do not address the specific economic or industrial developments between Taiwan and Japan. Therefore, there is insufficient evidence to evaluate the hypothesis.",
+      "reviews_used": [
+        "Octogone 77.pdf",
+        "Octogone 78.pdf"
+      ]
+    },
+    {
+      "hypothesis_id": "EnergyCommodities_20260312081518",
+      "hypothesis_text": "Investir dans First Majestic Silver Corp (AG) pourrait être intéressant en raison de la demande croissante d'argent pour les applications industrielles et technologiques, exacerbée par la distorsion des prix entre les marchés occidentaux et asiatiques.",
+      "theme": "Energy & Commodities",
+      "created_date": "2026-03-12T08:15:18Z",
+      "evaluation_date": "2026-03-12",
+      "verdict": "pending",
+      "confidence_delta": 0.0,
+      "evidence_for": [],
+      "evidence_against": [],
+      "reasoning": "The subsequent reviews provided do not contain any specific evidence related to the demand for silver or the price dynamics between Western and Asian markets, which are central to the hypothesis. The reviews focus on other commodities and geopolitical shifts, none of which directly confirm or contradict the hypothesis about First Majestic Silver Corp and silver demand.",
+      "reviews_used": [
+        "Octogone 77.pdf",
+        "Octogone 78.pdf"
+      ]
+    },
+    {
+      "hypothesis_id": "IndustrialTransformation_20260312081518",
+      "hypothesis_text": "Investir dans Neuralink pourrait être intéressant en raison de la production de masse d'interfaces cerveau-machine, ouvrant la voie à de nouvelles applications industrielles et médicales.",
+      "theme": "Industrial Transformation",
+      "created_date": "2026-03-12T08:15:18Z",
+      "evaluation_date": "2026-03-12",
+      "verdict": "pending",
+      "confidence_delta": 0.0,
+      "evidence_for": [],
+      "evidence_against": [],
+      "reasoning": "The subsequent reviews provided do not contain any relevant evidence directly related to Neuralink or the mass production of brain-machine interfaces. The reviews focus on other technological advancements and industrial transformations, but none are directly linked to the hypothesis about Neuralink's potential in industrial and medical applications.",
+      "reviews_used": [
+        "Octogone 77.pdf",
+        "Octogone 78.pdf"
+      ]
+    },
+    {
+      "hypothesis_id": "Geopolitics_20260312081542",
+      "hypothesis_text": "Investir dans l'ETF iShares MSCI Canada (EWC) pourrait être intéressant en raison de la diversification économique du Canada vers la Chine et le Qatar, réduisant sa dépendance aux États-Unis.",
+      "theme": "Geopolitics",
+      "created_date": "2026-03-12T08:15:42Z",
+      "evaluation_date": "2026-03-12",
+      "verdict": "pending",
+      "confidence_delta": 0.0,
+      "evidence_for": [],
+      "evidence_against": [],
+      "reasoning": "The review provided does not contain any specific evidence regarding Canada's economic diversification towards China and Qatar or its reduced dependence on the United States. The key facts and signals focus on broader geopolitical shifts involving the U.S., China, and India, but do not address the specific economic relationships mentioned in the hypothesis.",
+      "reviews_used": [
+        "Octogone 78.pdf"
+      ]
+    },
+    {
+      "hypothesis_id": "Technology_20260312081542",
+      "hypothesis_text": "Investir dans CATL (300750.SZ) pourrait être intéressant en raison du développement de la technologie des batteries sodium-ion, qui pourrait perturber les marchés actuels des batteries.",
+      "theme": "Technology",
+      "created_date": "2026-03-12T08:15:42Z",
+      "evaluation_date": "2026-03-12",
+      "verdict": "pending",
+      "confidence_delta": 0.0,
+      "evidence_for": [],
+      "evidence_against": [],
+      "reasoning": "The subsequent review provided does not contain any information related to CATL or the development of sodium-ion battery technology. The key facts and signals focus on other technological developments and companies, leaving the hypothesis without any supporting or contradicting evidence.",
+      "reviews_used": [
+        "Octogone 78.pdf"
+      ]
+    },
+    {
+      "hypothesis_id": "FinancialMarkets_20260312081542",
+      "hypothesis_text": "Investir dans Ripple (XRP) pourrait être intéressant en raison de son rôle majeur dans la finance numérique et son parrainage à Davos 2026, soulignant l'importance croissante des transactions directes.",
+      "theme": "Financial Markets",
+      "created_date": "2026-03-12T08:15:42Z",
+      "evaluation_date": "2026-03-12",
+      "verdict": "pending",
+      "confidence_delta": 0.0,
+      "evidence_for": [],
+      "evidence_against": [],
+      "reasoning": "The review provided does not contain any information relevant to the hypothesis about Ripple (XRP) and its role in digital finance or its sponsorship at Davos 2026. The key facts and signals focus on precious metals markets, which are unrelated to the hypothesis. Therefore, there is insufficient evidence to evaluate the hypothesis.",
+      "reviews_used": [
+        "Octogone 78.pdf"
+      ]
+    },
+    {
+      "hypothesis_id": "Geopolitics_20260312081619",
+      "hypothesis_text": "Investir dans REMX (VanEck Rare Earth ETF) pourrait être intéressant en raison de la montée des tensions sur les chaînes d'approvisionnement en terres rares entre la Chine et l'Occident.",
+      "theme": "Geopolitics",
+      "created_date": "2026-03-12T08:16:19Z",
+      "evaluation_date": "2026-03-12",
+      "verdict": "pending",
+      "confidence_delta": 0.0,
+      "evidence_for": [],
+      "evidence_against": [],
+      "reasoning": "Aucune revue ultérieure disponible pour évaluer cette hypothèse.",
+      "reviews_used": []
+    },
+    {
+      "hypothesis_id": "Technology_20260312081619",
+      "hypothesis_text": "Investir dans Tesla (TSLA) pourrait être intéressant en raison de l'industrialisation de la technologie d'électrode sèche, qui réduit la consommation d'énergie et augmente l'efficacité des batteries.",
+      "theme": "Technology",
+      "created_date": "2026-03-12T08:16:19Z",
+      "evaluation_date": "2026-03-12",
+      "verdict": "pending",
+      "confidence_delta": 0.0,
+      "evidence_for": [],
+      "evidence_against": [],
+      "reasoning": "Aucune revue ultérieure disponible pour évaluer cette hypothèse.",
+      "reviews_used": []
+    },
+    {
+      "hypothesis_id": "EnergyCommodities_20260312081619",
+      "hypothesis_text": "Investir dans l'ETF iShares U.S. Oil & Gas Exploration & Production (IEO) pourrait être intéressant en raison du réajustement des importations pétrolières indiennes vers les États-Unis et le Venezuela, renforçant la position américaine sur les marchés énergétiques.",
+      "theme": "Energy & Commodities",
+      "created_date": "2026-03-12T08:16:19Z",
+      "evaluation_date": "2026-03-12",
+      "verdict": "pending",
+      "confidence_delta": 0.0,
+      "evidence_for": [],
+      "evidence_against": [],
+      "reasoning": "Aucune revue ultérieure disponible pour évaluer cette hypothèse.",
+      "reviews_used": []
+    },
+    {
+      "hypothesis_id": "Geopolitics_20260312081701",
+      "hypothesis_text": "Investir dans l'ETF iShares MSCI Europe Financials (EUFN) pourrait être intéressant en raison de la nécessité croissante pour l'Europe de renforcer ses capacités de défense autonome face à la dépriorisation des préoccupations sécuritaires européennes par les États-Unis.",
+      "theme": "Geopolitics",
+      "created_date": "2026-03-12T08:17:01Z",
+      "evaluation_date": "2026-03-12",
+      "verdict": "pending",
+      "confidence_delta": 0.0,
+      "evidence_for": [],
+      "evidence_against": [],
+      "reasoning": "The subsequent reviews provided do not contain any specific evidence related to the hypothesis about investing in the iShares MSCI Europe Financials ETF due to Europe's need to strengthen its autonomous defense capabilities. The reviews focus on various geopolitical events and shifts, but none directly address European defense strategies or financial sector impacts related to the hypothesis. Therefore, the hypothesis remains pending with no supporting or contradicting evidence.",
+      "reviews_used": [
+        "Octogone 75.pdf",
+        "Octogone 76.pdf",
+        "Octogone 77.pdf",
+        "Octogone 78.pdf"
+      ]
+    },
+    {
+      "hypothesis_id": "Economics_20260312081701",
+      "hypothesis_text": "Investir dans l'ETF iShares MSCI India (INDA) pourrait être intéressant en raison de l'essor de l'Inde en tant que hub mondial de l'IA, stimulant la croissance économique et le leadership technologique.",
+      "theme": "Economics",
+      "created_date": "2026-03-12T08:17:01Z",
+      "evaluation_date": "2026-03-12",
+      "verdict": "pending",
+      "confidence_delta": 0.0,
+      "evidence_for": [],
+      "evidence_against": [],
+      "reasoning": "Aucune revue ultérieure disponible pour évaluer cette hypothèse.",
+      "reviews_used": []
+    },
+    {
+      "hypothesis_id": "Technology_20260312081701",
+      "hypothesis_text": "Investir dans l'ETF Global X Robotics & Artificial Intelligence (BOTZ) pourrait être intéressant en raison de l'émergence de nouvelles architectures d'IA visant l'Intelligence Générale, qui pourrait transformer les marchés technologiques.",
+      "theme": "Technology",
+      "created_date": "2026-03-12T08:17:01Z",
+      "evaluation_date": "2026-03-12",
+      "verdict": "pending",
+      "confidence_delta": 0.0,
+      "evidence_for": [],
+      "evidence_against": [],
+      "reasoning": "The provided review does not contain any specific information about the Global X Robotics & Artificial Intelligence ETF (BOTZ) or the emergence of new AI architectures aimed at General Intelligence. While there are signals related to AI and technology investments, none directly confirm or contradict the hypothesis about BOTZ being an interesting investment due to these factors.",
+      "reviews_used": [
+        "Octogone 78.pdf"
+      ]
+    },
+    {
+      "hypothesis_id": "EnergyCommodities_20260312081701",
+      "hypothesis_text": "Investir dans l'ETF Global X Lithium & Battery Tech (LIT) pourrait être intéressant en raison de l'innovation continue dans la technologie des batteries, notamment les batteries à base de sodium-ion et d'électrodes sèches.",
+      "theme": "Energy & Commodities",
+      "created_date": "2026-03-12T08:17:01Z",
+      "evaluation_date": "2026-03-12",
+      "verdict": "pending",
+      "confidence_delta": 0.0,
+      "evidence_for": [],
+      "evidence_against": [],
+      "reasoning": "Aucune revue ultérieure disponible pour évaluer cette hypothèse.",
+      "reviews_used": []
+    },
+    {
+      "hypothesis_id": "Geopolitics_20260312085316",
+      "hypothesis_text": "Investir dans l'ETF SPDR S&P Aerospace & Defense (XAR) pourrait être intéressant en raison de l'augmentation des tensions militaires entre la Chine et le Japon, ce qui pourrait stimuler les dépenses en défense.",
+      "theme": "Geopolitics",
+      "created_date": "2026-03-12T08:53:16Z",
+      "evaluation_date": "2026-03-12",
+      "verdict": "pending",
+      "confidence_delta": 0.0,
+      "evidence_for": [],
+      "evidence_against": [],
+      "reasoning": "The reviews provided do not contain specific evidence related to the hypothesis about increased military tensions between China and Japan leading to higher defense spending, which would make investing in the SPDR S&P Aerospace & Defense ETF (XAR) interesting. While there are mentions of geopolitical tensions and military maneuvers involving China, none directly link to increased defense spending by Japan or a direct impact on the aerospace and defense sector that would confirm or invalidate the hypothesis.",
+      "reviews_used": [
+        "Octogone 75.pdf",
+        "Octogone 76.pdf",
+        "Octogone 77.pdf",
+        "Octogone 78.pdf"
+      ]
+    },
+    {
+      "hypothesis_id": "Technology_20260312085316",
+      "hypothesis_text": "Investir dans Ehang (EH) pourrait être intéressant en raison de l'autorisation de déploiement commercial de taxis volants autonomes en Chine, ce qui pourrait révolutionner la mobilité urbaine.",
+      "theme": "Technology",
+      "created_date": "2026-03-12T08:53:16Z",
+      "evaluation_date": "2026-03-12",
+      "verdict": "pending",
+      "confidence_delta": 0.0,
+      "evidence_for": [],
+      "evidence_against": [],
+      "reasoning": "The subsequent reviews provided do not contain any key facts or signals related to Ehang (EH), the deployment of autonomous flying taxis in China, or the potential revolution in urban mobility. Therefore, there is no evidence to confirm or invalidate the hypothesis.",
+      "reviews_used": [
+        "Octogone 75.pdf",
+        "Octogone 76.pdf",
+        "Octogone 77.pdf",
+        "Octogone 78.pdf"
+      ]
+    },
+    {
+      "hypothesis_id": "Economics_20260312085316",
+      "hypothesis_text": "Investir dans l'ETF iShares MSCI Emerging Markets (EEM) pourrait être intéressant en raison de l'augmentation de l'influence économique de l'Asie par le contrôle des ressources critiques.",
+      "theme": "Economics",
+      "created_date": "2026-03-12T08:53:16Z",
+      "evaluation_date": "2026-03-12",
+      "verdict": "pending",
+      "confidence_delta": 0.0,
+      "evidence_for": [],
+      "evidence_against": [],
+      "reasoning": "The reviews provided do not contain specific evidence related to the hypothesis about the iShares MSCI Emerging Markets ETF and the influence of Asia through control of critical resources. While there are mentions of economic activities involving China and critical minerals, these do not directly confirm or contradict the hypothesis regarding the ETF's potential interest due to Asia's economic influence. Therefore, the hypothesis remains pending due to insufficient evidence.",
+      "reviews_used": [
+        "Octogone 77.pdf",
+        "Octogone 78.pdf"
+      ]
+    },
+    {
+      "hypothesis_id": "Technology_20260312085316",
+      "hypothesis_text": "Investir dans l'ETF Global X Cybersecurity (BUG) pourrait être intéressant en raison des vulnérabilités croissantes en cybersécurité en France et de la nécessité de renforcer les mesures de protection des données.",
+      "theme": "Technology",
+      "created_date": "2026-03-12T08:53:16Z",
+      "evaluation_date": "2026-03-12",
+      "verdict": "pending",
+      "confidence_delta": 0.0,
+      "evidence_for": [],
+      "evidence_against": [],
+      "reasoning": "The subsequent reviews provided do not contain any specific evidence related to the cybersecurity landscape in France or the performance and relevance of the Global X Cybersecurity ETF (BUG). The reviews focus on broader technological advancements and geopolitical developments, none of which directly confirm or contradict the hypothesis about investing in the cybersecurity ETF due to vulnerabilities in France. Therefore, the hypothesis remains pending due to a lack of relevant evidence.",
+      "reviews_used": [
+        "Octogone 76.pdf",
+        "Octogone 77.pdf",
+        "Octogone 78.pdf"
+      ]
+    },
+    {
+      "hypothesis_id": "Geopolitics_20260312111441",
+      "hypothesis_text": "Investir dans l'ETF iShares MSCI Frontier and Select EM ETF (FM) pourrait être intéressant en raison de l'instabilité géopolitique croissante en Afrique, notamment en République Démocratique du Congo, qui attire l'attention internationale sur ses ressources minérales.",
+      "theme": "Geopolitics",
+      "created_date": "2026-03-12T11:14:41Z",
+      "evaluation_date": "2026-03-12",
+      "verdict": "pending",
+      "confidence_delta": 0.0,
+      "evidence_for": [],
+      "evidence_against": [],
+      "reasoning": "The subsequent reviews provided do not contain any specific evidence related to the hypothesis about investing in the iShares MSCI Frontier and Select EM ETF (FM) due to geopolitical instability in Africa, particularly in the Democratic Republic of Congo. The reviews focus on geopolitical events in other regions such as Venezuela, the Middle East, and Asia, but do not mention Africa or the Democratic Republic of Congo. Therefore, there is no evidence to confirm or invalidate the hypothesis.",
+      "reviews_used": [
+        "Octogone 70.pdf",
+        "Octogone 71.pdf",
+        "Octogone 72.pdf",
+        "Octogone 73.pdf",
+        "Octogone 74.pdf",
+        "Octogone 75.pdf",
+        "Octogone 76.pdf",
+        "Octogone 77.pdf",
+        "Octogone 78.pdf"
+      ]
+    },
+    {
+      "hypothesis_id": "Economics_20260312111441",
+      "hypothesis_text": "Investir dans l'ETF Amplify Transformational Data Sharing (BLOK) pourrait être intéressant en raison de l'adoption croissante des cryptomonnaies facilitée par PayPal et la SEC, ce qui pourrait stimuler l'innovation et l'usage des technologies blockchain.",
+      "theme": "Economics",
+      "created_date": "2026-03-12T11:14:41Z",
+      "evaluation_date": "2026-03-12",
+      "verdict": "invalidated",
+      "confidence_delta": -0.3,
+      "evidence_for": [],
+      "evidence_against": [
+        "A massive liquidation event in the crypto markets erased $1.91 billion in a few hours.",
+        "Bitcoin ETFs saw a net withdrawal of $303 million since November 20.",
+        "Diminished institutional confidence in cryptocurrencies.",
+        "Potential prolonged bear market in cryptocurrencies.",
+        "Volatility in cryptocurrency markets due to macroeconomic factors."
+      ],
+      "reasoning": "The hypothesis suggested that investing in the ETF Amplify Transformational Data Sharing (BLOK) would be beneficial due to the growing adoption of cryptocurrencies facilitated by PayPal and the SEC. However, the reviews indicate significant negative trends in the cryptocurrency market, including massive liquidation events, net withdrawals from Bitcoin ETFs, and diminished institutional confidence. These factors suggest a decline in the attractiveness and stability of cryptocurrency investments, which contradicts the hypothesis. No evidence was found supporting the hypothesis of increased adoption or innovation driven by PayPal or the SEC.",
+      "reviews_used": [
+        "Octogone 73.pdf",
+        "Octogone 74.pdf"
+      ]
+    },
+    {
+      "hypothesis_id": "Technology_20260312111441",
+      "hypothesis_text": "Investir dans Oracle (ORCL) pourrait être intéressant en raison de son rôle central dans les investissements massifs en infrastructure d'IA avec OpenAI et NVIDIA, ce qui pourrait renforcer sa position sur le marché technologique.",
+      "theme": "Technology",
+      "created_date": "2026-03-12T11:14:41Z",
+      "evaluation_date": "2026-03-12",
+      "verdict": "confirmed",
+      "confidence_delta": 0.3,
+      "evidence_for": [
+        "Oracle and OpenAI signed a $300 billion deal for AI infrastructure.",
+        "Oracle's investment in AI infrastructure suggests a potential tech bubble."
+      ],
+      "evidence_against": [
+        "OpenAI's operational costs are unsustainable, leading to massive financial losses.",
+        "OpenAI's financial issues may affect its market position and technological advancements."
+      ],
+      "reasoning": "The hypothesis that investing in Oracle could be interesting due to its role in AI infrastructure investments with OpenAI and NVIDIA is confirmed by the substantial $300 billion deal between Oracle and OpenAI for AI infrastructure, indicating a strong commitment to this sector. This directly supports the hypothesis by showing Oracle's active involvement in AI infrastructure. However, OpenAI's financial instability presents a potential risk, but it does not outweigh the significance of the deal. Thus, the evidence strongly supports the hypothesis, with some caution due to OpenAI's financial challenges.",
+      "reviews_used": [
+        "Octogone 78.pdf",
+        "Octogone 77.pdf"
+      ]
+    },
+    {
+      "hypothesis_id": "EnergyCommodities_20260312112116",
+      "hypothesis_text": "Investir dans l'ETF Global X Uranium (URA) pourrait être intéressant en raison de la coopération nucléaire entre l'Iran et la Russie qui pourrait stimuler la demande en uranium.",
+      "theme": "Energy & Commodities",
+      "created_date": "2026-03-12T11:21:16Z",
+      "evaluation_date": "2026-03-12",
+      "verdict": "pending",
+      "confidence_delta": 0.0,
+      "evidence_for": [],
+      "evidence_against": [],
+      "reasoning": "Aucune revue ultérieure disponible pour évaluer cette hypothèse.",
+      "reviews_used": []
+    },
+    {
+      "hypothesis_id": "Technology_20260312112116",
+      "hypothesis_text": "Investir dans l'ETF VanEck Semiconductor (SMH) pourrait être intéressant en raison de la montée en puissance de l'autonomie technologique de la Chine et de l'importance stratégique des semi-conducteurs.",
+      "theme": "Technology",
+      "created_date": "2026-03-12T11:21:16Z",
+      "evaluation_date": "2026-03-12",
+      "verdict": "pending",
+      "confidence_delta": 0.0,
+      "evidence_for": [],
+      "evidence_against": [],
+      "reasoning": "Aucune revue ultérieure disponible pour évaluer cette hypothèse.",
+      "reviews_used": []
+    },
+    {
+      "hypothesis_id": "Geopolitics_20260312112116",
+      "hypothesis_text": "Investir dans l'ETF iShares MSCI ACWI ex U.S. (ACWX) pourrait être intéressant en raison des tensions croissantes entre les États-Unis et l'Iran, qui pourraient redistribuer les flux d'investissements vers d'autres marchés émergents.",
+      "theme": "Geopolitics",
+      "created_date": "2026-03-12T11:21:16Z",
+      "evaluation_date": "2026-03-12",
+      "verdict": "pending",
+      "confidence_delta": 0.0,
+      "evidence_for": [],
+      "evidence_against": [],
+      "reasoning": "Aucune revue ultérieure disponible pour évaluer cette hypothèse.",
+      "reviews_used": []
+    },
+    {
+      "hypothesis_id": "Geopolitics_20260312112940",
+      "hypothesis_text": "Investir dans l'ETF iShares MSCI Emerging Markets (EEM) pourrait être intéressant en raison de la reconnaissance par la France de la Palestine, ce qui pourrait influencer les dynamiques diplomatiques au Moyen-Orient et attirer des flux d'investissements vers les marchés émergents de la région.",
+      "theme": "Geopolitics",
+      "created_date": "2026-03-12T11:29:40Z",
+      "evaluation_date": "2026-03-12",
+      "verdict": "pending",
+      "confidence_delta": 0.0,
+      "evidence_for": [],
+      "evidence_against": [],
+      "reasoning": "The subsequent reviews do not provide any evidence directly related to the hypothesis about the impact of France recognizing Palestine on investment flows to emerging markets in the Middle East. The reviews focus on geopolitical tensions in other regions, such as Asia, Europe, and North America, and do not mention any changes in investment dynamics related to the Middle East or the specific ETF mentioned. Therefore, there is insufficient evidence to confirm or invalidate the hypothesis.",
+      "reviews_used": [
+        "Octogone 73.pdf",
+        "Octogone 74.pdf",
+        "Octogone 75.pdf",
+        "Octogone 76.pdf",
+        "Octogone 77.pdf",
+        "Octogone 78.pdf"
+      ]
+    },
+    {
+      "hypothesis_id": "EnergyCommodities_20260312112940",
+      "hypothesis_text": "Investir dans l'ETF Invesco Solar (TAN) pourrait être intéressant en raison des tensions régionales croissantes autour des ressources en eau du Nil, ce qui pourrait stimuler l'intérêt pour les énergies renouvelables en Afrique.",
+      "theme": "Energy & Commodities",
+      "created_date": "2026-03-12T11:29:40Z",
+      "evaluation_date": "2026-03-12",
+      "verdict": "pending",
+      "confidence_delta": 0.0,
+      "evidence_for": [],
+      "evidence_against": [],
+      "reasoning": "The subsequent reviews provided do not contain any specific evidence related to the hypothesis that regional tensions around the Nile's water resources would increase interest in renewable energy in Africa, particularly affecting the Invesco Solar ETF (TAN). The reviews focus on other energy and commodity issues, such as nuclear fusion, silver markets, and geopolitical tensions over critical minerals, but none directly address the causal link between Nile water tensions and renewable energy investments in Africa. Therefore, the hypothesis remains pending due to a lack of relevant evidence.",
+      "reviews_used": [
+        "Octogone 73.pdf",
+        "Octogone 74.pdf",
+        "Octogone 75.pdf",
+        "Octogone 76.pdf",
+        "Octogone 77.pdf",
+        "Octogone 78.pdf"
+      ]
+    },
+    {
+      "hypothesis_id": "Technology_20260312112940",
+      "hypothesis_text": "Investir dans l'ETF Global X Robotics & Artificial Intelligence (BOTZ) pourrait être intéressant en raison des investissements massifs dans l'infrastructure d'IA par OpenAI, Oracle et NVIDIA, ce qui pourrait stimuler le développement de l'IA et de la robotique.",
+      "theme": "Technology",
+      "created_date": "2026-03-12T11:29:40Z",
+      "evaluation_date": "2026-03-12",
+      "verdict": "partially_confirmed",
+      "confidence_delta": 0.2,
+      "evidence_for": [
+        "Oracle and OpenAI signed a $300 billion deal for AI infrastructure.",
+        "NVIDIA is set to acquire Google for $210 billion."
+      ],
+      "evidence_against": [
+        "OpenAI's operational costs are unsustainable, leading to massive financial losses."
+      ],
+      "reasoning": "The hypothesis that investing in the Global X Robotics & Artificial Intelligence ETF (BOTZ) could be interesting due to massive investments in AI infrastructure by OpenAI, Oracle, and NVIDIA is partially confirmed. The evidence shows significant investments by Oracle and OpenAI in AI infrastructure, as well as NVIDIA's major acquisition, which supports the hypothesis. However, OpenAI's financial instability presents a potential risk, weakening the overall confidence in the hypothesis. The evidence is mixed, with strong support from investment activities but also notable financial challenges for OpenAI.",
+      "reviews_used": [
+        "Octogone 76.pdf",
+        "Octogone 77.pdf",
+        "Octogone 78.pdf"
+      ]
+    },
+    {
+      "hypothesis_id": "Economics_20260312113937",
+      "hypothesis_text": "Investir dans l'ETF Global X Lithium & Battery Tech (LIT) pourrait être intéressant en raison des nouveaux développements dans l'extraction de lithium qui réduisent l'impact environnemental et les coûts de production.",
+      "theme": "Economics",
+      "created_date": "2026-03-12T11:39:37Z",
+      "evaluation_date": "2026-03-12",
+      "verdict": "pending",
+      "confidence_delta": 0.0,
+      "evidence_for": [],
+      "evidence_against": [],
+      "reasoning": "Aucune revue ultérieure disponible pour évaluer cette hypothèse.",
+      "reviews_used": []
+    },
+    {
+      "hypothesis_id": "Technology_20260312113937",
+      "hypothesis_text": "Investir dans l'ETF ARK Autonomous Technology & Robotics (ARKQ) pourrait être intéressant en raison des avancées dans les technologies autonomes et de la mobilité urbaine en Chine.",
+      "theme": "Technology",
+      "created_date": "2026-03-12T11:39:37Z",
+      "evaluation_date": "2026-03-12",
+      "verdict": "pending",
+      "confidence_delta": 0.0,
+      "evidence_for": [],
+      "evidence_against": [],
+      "reasoning": "The subsequent reviews provided do not contain any specific evidence related to the performance or developments of the ARK Autonomous Technology & Robotics ETF (ARKQ) or advancements in autonomous technologies and urban mobility in China. The reviews focus on various technological advancements and market dynamics, but none directly address the hypothesis concerning ARKQ or the specific context of Chinese technological advancements in autonomy and urban mobility. Therefore, the hypothesis remains pending due to a lack of relevant evidence.",
+      "reviews_used": [
+        "Octogone 76.pdf",
+        "Octogone 77.pdf",
+        "Octogone 78.pdf"
+      ]
+    },
+    {
+      "hypothesis_id": "EnergyCommodities_20260312113937",
+      "hypothesis_text": "Investir dans l'ETF Global X Uranium (URA) pourrait être intéressant en raison de la coopération nucléaire entre l'Iran et la Russie, qui pourrait influencer la dynamique énergétique régionale.",
+      "theme": "Energy & Commodities",
+      "created_date": "2026-03-12T11:39:37Z",
+      "evaluation_date": "2026-03-12",
+      "verdict": "pending",
+      "confidence_delta": 0.0,
+      "evidence_for": [],
+      "evidence_against": [],
+      "reasoning": "Aucune revue ultérieure disponible pour évaluer cette hypothèse.",
+      "reviews_used": []
+    },
+    {
+      "hypothesis_id": "Geopolitics_20260312115938",
+      "hypothesis_text": "Investir dans l'ETF iShares MSCI India (INDA) pourrait être intéressant en raison de l'émergence de l'Inde en tant que hub mondial de l'IA, soutenue par un investissement de 15 milliards de dollars de Google.",
+      "theme": "Geopolitics",
+      "created_date": "2026-03-12T11:59:38Z",
+      "evaluation_date": "2026-03-12",
+      "verdict": "pending",
+      "confidence_delta": 0.0,
+      "evidence_for": [],
+      "evidence_against": [],
+      "reasoning": "The subsequent reviews provided do not contain any specific evidence related to the hypothesis about investing in the iShares MSCI India ETF due to India's emergence as a global AI hub supported by Google's investment. The reviews focus on geopolitical tensions, economic shifts, and strategic alliances, but none mention India's AI sector or Google's investment in India. Therefore, there is insufficient evidence to confirm or invalidate the hypothesis.",
+      "reviews_used": [
+        "Octogone 73.pdf",
+        "Octogone 74.pdf",
+        "Octogone 75.pdf",
+        "Octogone 76.pdf",
+        "Octogone 77.pdf",
+        "Octogone 78.pdf"
+      ]
+    },
+    {
+      "hypothesis_id": "MilitaryDefense_20260312115938",
+      "hypothesis_text": "Investir dans l'ETF iShares U.S. Aerospace & Defense (ITA) pourrait être intéressant en raison de l'escalade militaire des États-Unis dans les Caraïbes, visant à influencer le contrôle des réserves pétrolières vénézuéliennes.",
+      "theme": "Military & Defense",
+      "created_date": "2026-03-12T11:59:38Z",
+      "evaluation_date": "2026-03-12",
+      "verdict": "partially_confirmed",
+      "confidence_delta": 0.2,
+      "evidence_for": [
+        "The US has implemented a maritime blockade to enforce sanctions on Venezuela.",
+        "US actions in Venezuela reflect continued military interventionism."
+      ],
+      "evidence_against": [],
+      "reasoning": "The hypothesis suggests that investing in the iShares U.S. Aerospace & Defense ETF could be beneficial due to US military escalation in the Caribbean, specifically targeting Venezuelan oil reserves. The evidence from review 75 confirms that the US has taken military action by implementing a maritime blockade on Venezuela, which aligns with the hypothesis of increased military involvement in the region. Additionally, review 78 indicates continued US military interventionism in Venezuela. However, there is no direct evidence linking these actions to an increase in the value of the ETF or specific military spending increases that would benefit the ETF. Thus, the hypothesis is partially confirmed, as there is some evidence of US military escalation, but not enough to fully confirm the investment outcome.",
+      "reviews_used": [
+        "Octogone 75.pdf",
+        "Octogone 78.pdf"
+      ]
+    },
+    {
+      "hypothesis_id": "Technology_20260312115938",
+      "hypothesis_text": "Investir dans l'ETF VanEck Vectors Semiconductor (SMH) pourrait être intéressant en raison de la poussée de la Chine pour l'autonomie technologique, ce qui pourrait stimuler la demande pour des semi-conducteurs produits localement.",
+      "theme": "Technology",
+      "created_date": "2026-03-12T11:59:38Z",
+      "evaluation_date": "2026-03-12",
+      "verdict": "partially_confirmed",
+      "confidence_delta": 0.2,
+      "evidence_for": [
+        "China is restricting access to foreign semiconductors to promote domestic solutions.",
+        "China's semiconductor strategy suggests a move towards technological self-reliance."
+      ],
+      "evidence_against": [],
+      "reasoning": "The hypothesis suggests that China's push for technological autonomy would increase demand for locally produced semiconductors, potentially benefiting the VanEck Vectors Semiconductor ETF. The evidence from review 75 indicates that China is indeed restricting access to foreign semiconductors to promote domestic solutions, aligning with the hypothesis. However, there is no direct evidence linking this strategy to increased demand for the specific ETF mentioned. Thus, the hypothesis is partially confirmed with some supporting evidence but lacks comprehensive confirmation.",
+      "reviews_used": [
+        "Octogone 75.pdf"
+      ]
+    }
+  ]
+}

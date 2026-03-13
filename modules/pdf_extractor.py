@@ -74,15 +74,16 @@ class PDFExtractor:
             Path to the source PDF.
         skip_pages:
             List of page indices to skip. Supports negative indices
-            (e.g. -1 for last page). Defaults to [0, -1] to skip cover
-            and back page.
+            (e.g. -1 for last page). Defaults to [-1] to skip only the
+            back page, so the cover (where the publication date often
+            appears) is preserved in the extracted text.
         """
         pdf_file = Path(pdf_path)
         if not pdf_file.is_file():
             raise FileNotFoundError(f"PDF introuvable: {pdf_file}")
 
         if skip_pages is None:
-            skip_pages = [0, -1]
+            skip_pages = [-1]
 
         doc = fitz.open(pdf_file)  # type: ignore[arg-type]
         n_pages = doc.page_count
